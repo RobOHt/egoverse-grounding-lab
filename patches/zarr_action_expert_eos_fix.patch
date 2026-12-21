@@ -1,0 +1,30 @@
+diff --git a/egomimic/rldb/zarr/zarr_dataset_action_expert.py b/egomimic/rldb/zarr/zarr_dataset_action_expert.py
+index 9a4194b..e4c8d12 100644
+--- a/egomimic/rldb/zarr/zarr_dataset_action_expert.py
++++ b/egomimic/rldb/zarr/zarr_dataset_action_expert.py
+@@ -64,9 +64,11 @@ class ZarrActionExpertDataset(ZarrDataset):
+         decoded = [self._decode_json_entry(x) for x in raw]
+         self._annotations = [d for d in decoded if isinstance(d, dict)]
+         for i, ann in enumerate(self._annotations):
+-            start_idx = int(ann.get("start_idx", -1))
+-            end_idx = int(ann.get("end_idx", -1))
+-            for idx in range(start_idx, end_idx + 1):
++            start_idx = max(0, int(ann.get("start_idx", -1)))
++            end_idx = min(int(ann.get("end_idx", -1)), self._episode_total_frames)
++            if end_idx <= start_idx:
++                continue
++            for idx in range(start_idx, end_idx):
+                 self.annotation_map[idx] = i
+         return self.annotation_map
+ 
+@@ -143,7 +145,9 @@ class ZarrActionExpertDataset(ZarrDataset):
+         """
+         t = self._valid_frame_indices[index]
+         ann = self._annotations[self.annotation_map[t]]
+-        bos, eos = int(ann["start_idx"]), int(ann["end_idx"])
++        bos = max(0, int(ann["start_idx"]))
++        eos = min(int(ann["end_idx"]) - 1, self._episode_total_frames - 1)
++        eos = max(bos, eos)
+ 
+         try:
+             data: dict = {}

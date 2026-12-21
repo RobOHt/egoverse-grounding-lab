@@ -1,0 +1,134 @@
+{
+  "repo": "GaTech-RL2/EgoVerse",
+  "baseCommit": "9a4194b",
+  "targetFile": "egomimic/rldb/zarr/zarr_dataset_action_expert.py",
+  "patchFile": "patches/zarr_action_expert_eos_fix.patch",
+  "unifiedDiff": "diff --git a/egomimic/rldb/zarr/zarr_dataset_action_expert.py b/egomimic/rldb/zarr/zarr_dataset_action_expert.py\nindex 9a4194b..e4c8d12 100644\n--- a/egomimic/rldb/zarr/zarr_dataset_action_expert.py\n+++ b/egomimic/rldb/zarr/zarr_dataset_action_expert.py\n@@ -64,9 +64,11 @@ class ZarrActionExpertDataset(ZarrDataset):\n         decoded = [self._decode_json_entry(x) for x in raw]\n         self._annotations = [d for d in decoded if isinstance(d, dict)]\n         for i, ann in enumerate(self._annotations):\n-            start_idx = int(ann.get(\"start_idx\", -1))\n-            end_idx = int(ann.get(\"end_idx\", -1))\n-            for idx in range(start_idx, end_idx + 1):\n+            start_idx = max(0, int(ann.get(\"start_idx\", -1)))\n+            end_idx = min(int(ann.get(\"end_idx\", -1)), self._episode_total_frames)\n+            if end_idx <= start_idx:\n+                continue\n+            for idx in range(start_idx, end_idx):\n                 self.annotation_map[idx] = i\n         return self.annotation_map\n \n@@ -143,7 +145,9 @@ class ZarrActionExpertDataset(ZarrDataset):\n         \"\"\"\n         t = self._valid_frame_indices[index]\n         ann = self._annotations[self.annotation_map[t]]\n-        bos, eos = int(ann[\"start_idx\"]), int(ann[\"end_idx\"])\n+        bos = max(0, int(ann[\"start_idx\"]))\n+        eos = min(int(ann[\"end_idx\"]) - 1, self._episode_total_frames - 1)\n+        eos = max(bos, eos)\n \n         try:\n             data: dict = {}\n",
+  "pytestSummary": {
+    "passed": 15,
+    "failed": 0,
+    "cases": [
+      {
+        "name": "test_snapper_synthetic_peak_to_trough",
+        "status": "passed",
+        "detail": "tests/test_boundary_snapper.py::test_snapper_synthetic_peak_to_trough (0.00s)"
+      },
+      {
+        "name": "test_snapper_invariants_on_real_episodes",
+        "status": "passed",
+        "detail": "tests/test_boundary_snapper.py::test_snapper_invariants_on_real_episodes (0.94s)"
+      },
+      {
+        "name": "test_real_peak_split_69b92ded_f1680_significantly_reduced",
+        "status": "passed",
+        "detail": "tests/test_boundary_snapper.py::test_real_peak_split_69b92ded_f1680_significantly_reduced (0.25s)"
+      },
+      {
+        "name": "test_eos_patch_applies_cleanly_to_upstream_file",
+        "status": "passed",
+        "detail": "tests/test_eos_patch.py::test_eos_patch_applies_cleanly_to_upstream_file (0.21s)"
+      },
+      {
+        "name": "test_annotation_map_half_open_and_empty_span_skip",
+        "status": "passed",
+        "detail": "tests/test_eos_patch.py::test_annotation_map_half_open_and_empty_span_skip (0.00s)"
+      },
+      {
+        "name": "test_live_zarr_unpadded_index_error_696ac826",
+        "status": "passed",
+        "detail": "tests/test_eos_patch.py::test_live_zarr_unpadded_index_error_696ac826 (0.05s)"
+      },
+      {
+        "name": "test_live_zarr_padded_mono_zero_eos_6a118f84",
+        "status": "passed",
+        "detail": "tests/test_eos_patch.py::test_live_zarr_padded_mono_zero_eos_6a118f84 (0.06s)"
+      },
+      {
+        "name": "test_live_zarr_interior_caption_leak_69b92ded",
+        "status": "passed",
+        "detail": "tests/test_eos_patch.py::test_live_zarr_interior_caption_leak_69b92ded (0.06s)"
+      },
+      {
+        "name": "test_laterality_all_five_classes",
+        "status": "passed",
+        "detail": "tests/test_laterality_and_linter.py::test_laterality_all_five_classes (0.00s)"
+      },
+      {
+        "name": "test_caption_enrichment_preserves_objects_and_flags_false_no_action",
+        "status": "passed",
+        "detail": "tests/test_laterality_and_linter.py::test_caption_enrichment_preserves_objects_and_flags_false_no_action (0.00s)"
+      },
+      {
+        "name": "test_multimodal_linter_10_rules_vs_upstream_validate",
+        "status": "passed",
+        "detail": "tests/test_laterality_and_linter.py::test_multimodal_linter_10_rules_vs_upstream_validate (0.19s)"
+      },
+      {
+        "name": "test_summary_json_conforms_to_schema",
+        "status": "passed",
+        "detail": "tests/test_schema_and_privacy.py::test_summary_json_conforms_to_schema (0.03s)"
+      },
+      {
+        "name": "test_episodes_and_cases_json_conform_to_schema",
+        "status": "passed",
+        "detail": "tests/test_schema_and_privacy.py::test_episodes_and_cases_json_conform_to_schema (0.10s)"
+      },
+      {
+        "name": "test_benchmark_and_dpo_artifacts_valid",
+        "status": "passed",
+        "detail": "tests/test_schema_and_privacy.py::test_benchmark_and_dpo_artifacts_valid (0.10s)"
+      },
+      {
+        "name": "test_strict_zero_pii_and_no_operator_ids",
+        "status": "passed",
+        "detail": "tests/test_schema_and_privacy.py::test_strict_zero_pii_and_no_operator_ids (0.25s)"
+      }
+    ]
+  },
+  "liveProbes": [
+    {
+      "episodeHash": "696ac826ba086f973109c984",
+      "generation": "current",
+      "totalFrames": 3283,
+      "arrayLength": 3283,
+      "spanCount": 8,
+      "bugMode": "IndexError -> silent frame drop",
+      "unpatchedBehavior": "IndexError: index 0 is out of bounds for axis 0 with size 0 on frame 3283 (T=3283, shape=3283) -> caught by __getitem__, silently resamples & drops all 943 frames of terminal span",
+      "patchedBehavior": "VALID EOS frame 3282: quat_norm=1.0000, nonzero_kp=True, eos_text='pick up bag'",
+      "framesRecovered": 943
+    },
+    {
+      "episodeHash": "6a118f8400bd52fce52cb904",
+      "generation": "mono",
+      "totalFrames": 3599,
+      "arrayLength": 3600,
+      "spanCount": 1,
+      "bugMode": "Silent all-zero padded EOS goal",
+      "unpatchedBehavior": "SILENT CORRUPTION: read padded frame 3599 (T=3599, shape=3600) -> obs_head_pose=[0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0] & left.obs_keypoints all-zero",
+      "patchedBehavior": "VALID EOS frame 3598: quat_norm=1.0000, nonzero_kp=True, eos_text='Hanging clothes on hangers and removing laundry from a washi'",
+      "framesRecovered": 3599
+    },
+    {
+      "episodeHash": "69b92dedfe5dea81e8054629",
+      "generation": "current",
+      "totalFrames": 2695,
+      "arrayLength": 2695,
+      "spanCount": 13,
+      "bugMode": "Next-span EOS caption leak",
+      "unpatchedBehavior": "At boundary f=270: _annotation_text_for_frame(270) returns next span 'shake pot, place pot on rack' instead of current span 'rinse pot with water, close faucet'.",
+      "patchedBehavior": "At inclusive eos=269: _annotation_text_for_frame(269) correctly returns 'rinse pot with water, close faucet'.",
+      "framesRecovered": 0
+    },
+    {
+      "episodeHash": "69b1c3d03780875f4907ba3c",
+      "generation": "current",
+      "totalFrames": 1219,
+      "arrayLength": 1219,
+      "spanCount": 1,
+      "bugMode": "IndexError -> silent frame drop",
+      "unpatchedBehavior": "IndexError: index 0 is out of bounds for axis 0 with size 0 on frame 1219 (T=1219, shape=1219) -> caught by __getitem__, silently resamples & drops all 1219 frames of terminal span",
+      "patchedBehavior": "VALID EOS frame 1218: quat_norm=1.0000, nonzero_kp=True, eos_text='clean chain with tweezers'",
+      "framesRecovered": 1219
+    }
+  ]
+}

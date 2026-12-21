@@ -1,0 +1,3890 @@
+{
+  "modelId": "google/siglip-base-patch16-224",
+  "seed": 20261221,
+  "cleanPoolEpisodes": 207,
+  "scoredMp4Episodes": 43,
+  "overall": {
+    "kinematicsMacroAuroc": 0.9163,
+    "vlmMacroAuroc": 0.7008,
+    "fusedMacroAuroc": 0.9942,
+    "omissionFusedAuroc": 1.0,
+    "silentSubFusedAuroc": 0.9827
+  },
+  "defects": [
+    {
+      "defectId": "false_no_action",
+      "label": "False 'no action' / 'idle'",
+      "taxonomy": "visible_omission",
+      "nPositives": 31,
+      "nNegatives": 30,
+      "kinematicsAuroc": 1.0,
+      "vlmAuroc": 0.9226,
+      "fusedAuroc": 1.0,
+      "kinematicsRecallAt5Fpr": 1.0,
+      "vlmRecallAt5Fpr": 0.129,
+      "fusedRecallAt5Fpr": 1.0,
+      "whyModalitiesComplement": "3D fingertip path & velocity immediately expose active manipulation inside 'no action' spans; SigLIP adds scene confirmation.",
+      "samples": [
+        {
+          "id": "fna_real_00",
+          "episodeHash": "696ac826ba086f973109c984",
+          "isDefect": true,
+          "kinScore": 0.9531,
+          "vlmScore": 0.4441,
+          "fusedScore": 0.9739,
+          "note": "Real 'NO ACTION' span: tip=1.99m, p90=0.39m/s, idle=0%"
+        },
+        {
+          "id": "fna_real_01",
+          "episodeHash": "6972c57bf759c9e8c92a617d",
+          "isDefect": true,
+          "kinScore": 0.9693,
+          "vlmScore": 0.4255,
+          "fusedScore": 0.9824,
+          "note": "Real 'no action' span: tip=0.52m, p90=0.65m/s, idle=0%"
+        },
+        {
+          "id": "fna_real_02",
+          "episodeHash": "692e75505aae241ad236e847",
+          "isDefect": true,
+          "kinScore": 0.8486,
+          "vlmScore": 0.6508,
+          "fusedScore": 0.9471,
+          "note": "Real 'idle' span: tip=0.25m, p90=0.29m/s, idle=0%"
+        },
+        {
+          "id": "fna_real_03",
+          "episodeHash": "692e75505aae241ad236e847",
+          "isDefect": true,
+          "kinScore": 0.9472,
+          "vlmScore": 0.612,
+          "fusedScore": 0.9795,
+          "note": "Real 'idle' span: tip=0.72m, p90=0.58m/s, idle=0%"
+        },
+        {
+          "id": "fna_real_04",
+          "episodeHash": "692e8302aec602a46af1021c",
+          "isDefect": true,
+          "kinScore": 0.6224,
+          "vlmScore": 0.4928,
+          "fusedScore": 0.8085,
+          "note": "Real 'idle' span: tip=0.21m, p90=0.44m/s, idle=38%"
+        },
+        {
+          "id": "fna_real_05",
+          "episodeHash": "692e9b7dc609aae267b277f4",
+          "isDefect": true,
+          "kinScore": 0.6225,
+          "vlmScore": 0.4655,
+          "fusedScore": 0.7982,
+          "note": "Real 'idle' span: tip=0.56m, p90=0.21m/s, idle=0%"
+        },
+        {
+          "id": "fna_real_06",
+          "episodeHash": "692eac182fa9ba56c08f81ec",
+          "isDefect": true,
+          "kinScore": 0.6657,
+          "vlmScore": 0.5349,
+          "fusedScore": 0.8445,
+          "note": "Real 'idle' span: tip=0.14m, p90=0.20m/s, idle=0%"
+        },
+        {
+          "id": "fna_real_07",
+          "episodeHash": "696bd2e321d8e8ab8ddc8449",
+          "isDefect": true,
+          "kinScore": 0.6428,
+          "vlmScore": 0.4739,
+          "fusedScore": 0.8121,
+          "note": "Real 'no action' span: tip=0.31m, p90=0.19m/s, idle=0%"
+        },
+        {
+          "id": "fna_real_08",
+          "episodeHash": "696e889acd77b98fe52b5343",
+          "isDefect": true,
+          "kinScore": 0.7112,
+          "vlmScore": 0.473,
+          "fusedScore": 0.8478,
+          "note": "Real 'no action' span: tip=0.50m, p90=0.36m/s, idle=15%"
+        },
+        {
+          "id": "fna_real_09",
+          "episodeHash": "69b4a6ec70be8493faa0a1b4",
+          "isDefect": true,
+          "kinScore": 0.964,
+          "vlmScore": 0.5303,
+          "fusedScore": 0.9831,
+          "note": "Real 'no action' span: tip=0.46m, p90=0.54m/s, idle=0%"
+        },
+        {
+          "id": "fna_real_10",
+          "episodeHash": "69b9924502ef422eb23d8ae1",
+          "isDefect": true,
+          "kinScore": 0.6324,
+          "vlmScore": 0.4781,
+          "fusedScore": 0.8081,
+          "note": "Real 'no action' span: tip=0.44m, p90=0.19m/s, idle=0%"
+        },
+        {
+          "id": "fna_real_11",
+          "episodeHash": "69b9924502ef422eb23d8ae1",
+          "isDefect": true,
+          "kinScore": 0.6991,
+          "vlmScore": 0.4993,
+          "fusedScore": 0.8493,
+          "note": "Real 'no action' span: tip=0.77m, p90=0.23m/s, idle=0%"
+        },
+        {
+          "id": "fna_plant_00",
+          "episodeHash": "696d9e60cdaff5670111cd9f",
+          "isDefect": true,
+          "kinScore": 0.7482,
+          "vlmScore": 0.4103,
+          "fusedScore": 0.8515,
+          "note": "Planted 'no action' over 'place plastic casing on cutting boar' (tip=0.94m, p90=0.30m/s)"
+        },
+        {
+          "id": "fna_plant_01",
+          "episodeHash": "696b9ee22efe1549985cf854",
+          "isDefect": true,
+          "kinScore": 0.8677,
+          "vlmScore": 0.5898,
+          "fusedScore": 0.9457,
+          "note": "Planted 'no action' over 'place plastic bag on pile on table, ' (tip=0.78m, p90=0.37m/s)"
+        },
+        {
+          "id": "fna_plant_02",
+          "episodeHash": "696d9e60cdaff5670111cd9f",
+          "isDefect": true,
+          "kinScore": 0.8076,
+          "vlmScore": 0.4103,
+          "fusedScore": 0.8865,
+          "note": "Planted 'no action' over 'pick up sausage and remove plastic c' (tip=1.81m, p90=0.28m/s)"
+        },
+        {
+          "id": "fna_plant_03",
+          "episodeHash": "69b51ff8f83765e0c840d35f",
+          "isDefect": true,
+          "kinScore": 0.7257,
+          "vlmScore": 0.4873,
+          "fusedScore": 0.8594,
+          "note": "Planted 'no action' over 'scrub shoe sole with wooden brush' (tip=4.80m, p90=0.31m/s)"
+        },
+        {
+          "id": "fna_plant_04",
+          "episodeHash": "6922fdcf16564f58c9f031ed",
+          "isDefect": true,
+          "kinScore": 0.6807,
+          "vlmScore": 0.714,
+          "fusedScore": 0.9087,
+          "note": "Planted 'no action' over 'arrange ribbon loops to shape bow' (tip=3.64m, p90=0.24m/s)"
+        },
+        {
+          "id": "fna_plant_05",
+          "episodeHash": "6922fdcf16564f58c9f031ed",
+          "isDefect": true,
+          "kinScore": 0.8738,
+          "vlmScore": 0.714,
+          "fusedScore": 0.9639,
+          "note": "Planted 'no action' over 'place looped ribbon in basket' (tip=1.02m, p90=0.34m/s)"
+        },
+        {
+          "id": "fna_plant_06",
+          "episodeHash": "693a31efb74aa07c3c24e56a",
+          "isDefect": true,
+          "kinScore": 0.923,
+          "vlmScore": 0.7309,
+          "fusedScore": 0.9793,
+          "note": "Planted 'no action' over 'spread coffee beans in wooden tray' (tip=0.53m, p90=0.31m/s)"
+        },
+        {
+          "id": "fna_plant_07",
+          "episodeHash": "696ce57da199224e8d662386",
+          "isDefect": true,
+          "kinScore": 0.9539,
+          "vlmScore": 0.5259,
+          "fusedScore": 0.9781,
+          "note": "Planted 'no action' over 'use edges of the container to smooth' (tip=1.32m, p90=0.50m/s)"
+        },
+        {
+          "id": "fna_plant_08",
+          "episodeHash": "6922fdcf16564f58c9f031ed",
+          "isDefect": true,
+          "kinScore": 0.5955,
+          "vlmScore": 0.714,
+          "fusedScore": 0.8843,
+          "note": "Planted 'no action' over 'fold black ribbon into multiple loop' (tip=2.32m, p90=0.18m/s)"
+        },
+        {
+          "id": "fna_plant_09",
+          "episodeHash": "69716a85a3492b577d5cab5a",
+          "isDefect": true,
+          "kinScore": 0.7048,
+          "vlmScore": 0.5457,
+          "fusedScore": 0.8659,
+          "note": "Planted 'no action' over 'tighten screw on plug pin terminal w' (tip=0.95m, p90=0.22m/s)"
+        },
+        {
+          "id": "fna_plant_10",
+          "episodeHash": "69b68aac80012debc6d9729f",
+          "isDefect": true,
+          "kinScore": 0.8187,
+          "vlmScore": 0.4279,
+          "fusedScore": 0.8963,
+          "note": "Planted 'no action' over 'sharpen knife on whetstone' (tip=9.44m, p90=0.49m/s)"
+        },
+        {
+          "id": "fna_plant_11",
+          "episodeHash": "69b1cd73c624fdc604dfeefb",
+          "isDefect": true,
+          "kinScore": 0.8643,
+          "vlmScore": 0.5611,
+          "fusedScore": 0.9404,
+          "note": "Planted 'no action' over 'pick up circuit board, pick up vga c' (tip=0.65m, p90=0.38m/s)"
+        },
+        {
+          "id": "fna_plant_12",
+          "episodeHash": "696d9e60cdaff5670111cd9f",
+          "isDefect": true,
+          "kinScore": 0.6807,
+          "vlmScore": 0.4103,
+          "fusedScore": 0.8117,
+          "note": "Planted 'no action' over 'pick up knife from table and cut sau' (tip=1.33m, p90=0.26m/s)"
+        },
+        {
+          "id": "fna_plant_13",
+          "episodeHash": "69b5336c9e5d189b4aae8437",
+          "isDefect": true,
+          "kinScore": 0.8994,
+          "vlmScore": 0.5642,
+          "fusedScore": 0.9562,
+          "note": "Planted 'no action' over 'pick up packet, open packet' (tip=2.13m, p90=0.44m/s)"
+        },
+        {
+          "id": "fna_plant_14",
+          "episodeHash": "69b1c3cf47ea4996a92d68d9",
+          "isDefect": true,
+          "kinScore": 0.7747,
+          "vlmScore": 0.577,
+          "fusedScore": 0.9047,
+          "note": "Planted 'no action' over 'place screw on table, unscrew screw ' (tip=3.03m, p90=0.32m/s)"
+        },
+        {
+          "id": "fna_plant_15",
+          "episodeHash": "69716a85a3492b577d5cab5a",
+          "isDefect": true,
+          "kinScore": 0.9186,
+          "vlmScore": 0.5457,
+          "fusedScore": 0.963,
+          "note": "Planted 'no action' over 'place screwdriver on table' (tip=1.01m, p90=0.62m/s)"
+        },
+        {
+          "id": "fna_plant_16",
+          "episodeHash": "696ce57da199224e8d662386",
+          "isDefect": true,
+          "kinScore": 0.9013,
+          "vlmScore": 0.5259,
+          "fusedScore": 0.9532,
+          "note": "Planted 'no action' over 'pour cocoa powder into the jug' (tip=1.41m, p90=0.54m/s)"
+        },
+        {
+          "id": "fna_plant_17",
+          "episodeHash": "696ce57da199224e8d662386",
+          "isDefect": true,
+          "kinScore": 0.9418,
+          "vlmScore": 0.5259,
+          "fusedScore": 0.9724,
+          "note": "Planted 'no action' over 'adjust container and measuring equip' (tip=1.71m, p90=0.52m/s)"
+        },
+        {
+          "id": "fna_plant_18",
+          "episodeHash": "69b5336c9e5d189b4aae8437",
+          "isDefect": true,
+          "kinScore": 0.8895,
+          "vlmScore": 0.5642,
+          "fusedScore": 0.9518,
+          "note": "Planted 'no action' over 'adjust snack packets on table, place' (tip=3.26m, p90=0.40m/s)"
+        },
+        {
+          "id": "fna_clean_00",
+          "episodeHash": "692e9b7dc609aae267b277f4",
+          "isDefect": false,
+          "kinScore": 0.2606,
+          "vlmScore": 0.3895,
+          "fusedScore": 0.5486,
+          "note": "Low-motion / micro-motion span 'idle' (idle=36%, p90=0.11m/s)"
+        },
+        {
+          "id": "fna_clean_01",
+          "episodeHash": "696be4428318b8ceb8224a93",
+          "isDefect": false,
+          "kinScore": 0.0351,
+          "vlmScore": 0.6979,
+          "fusedScore": 0.7085,
+          "note": "Low-motion / micro-motion span 'manipulate circuit board with mult' (idle=95%, p90=0.03m/s)"
+        },
+        {
+          "id": "fna_clean_02",
+          "episodeHash": "696bb89e0ac58bb141246efd",
+          "isDefect": false,
+          "kinScore": 0.0354,
+          "vlmScore": 0.3895,
+          "fusedScore": 0.4111,
+          "note": "Low-motion / micro-motion span 'pour liquid from funnel into bottl' (idle=93%, p90=0.03m/s)"
+        },
+        {
+          "id": "fna_clean_03",
+          "episodeHash": "696da38bd0d963e7237523ad",
+          "isDefect": false,
+          "kinScore": 0.047,
+          "vlmScore": 0.3895,
+          "fusedScore": 0.4182,
+          "note": "Low-motion / micro-motion span 'fill bottle with liquid from syrin' (idle=92%, p90=0.06m/s)"
+        },
+        {
+          "id": "fna_clean_04",
+          "episodeHash": "69b4bee26e1591125967e8aa",
+          "isDefect": false,
+          "kinScore": 0.0364,
+          "vlmScore": 0.496,
+          "fusedScore": 0.5143,
+          "note": "Low-motion / micro-motion span 'transfer liquid into measuring cyl' (idle=92%, p90=0.03m/s)"
+        },
+        {
+          "id": "fna_clean_05",
+          "episodeHash": "696be4428318b8ceb8224a93",
+          "isDefect": false,
+          "kinScore": 0.0404,
+          "vlmScore": 0.6907,
+          "fusedScore": 0.7032,
+          "note": "Low-motion / micro-motion span 'manipulate circuit board with mult' (idle=91%, p90=0.04m/s)"
+        },
+        {
+          "id": "fna_clean_06",
+          "episodeHash": "696bafe2778afed01d13c909",
+          "isDefect": false,
+          "kinScore": 0.0459,
+          "vlmScore": 0.3895,
+          "fusedScore": 0.4175,
+          "note": "Low-motion / micro-motion span 'pick up wash bottle, pour liquid f' (idle=86%, p90=0.03m/s)"
+        },
+        {
+          "id": "fna_clean_07",
+          "episodeHash": "69b1cd9aa54d92d7ca5c8845",
+          "isDefect": false,
+          "kinScore": 0.0433,
+          "vlmScore": 0.3895,
+          "fusedScore": 0.4159,
+          "note": "Low-motion / micro-motion span 'pour liquid into bottle' (idle=86%, p90=0.03m/s)"
+        },
+        {
+          "id": "fna_clean_08",
+          "episodeHash": "696ce4b16ed3eb90778f067e",
+          "isDefect": false,
+          "kinScore": 0.0474,
+          "vlmScore": 0.3895,
+          "fusedScore": 0.4184,
+          "note": "Low-motion / micro-motion span 'presses the beads on the card' (idle=83%, p90=0.02m/s)"
+        },
+        {
+          "id": "fna_clean_09",
+          "episodeHash": "6972c57bf759c9e8c92a617d",
+          "isDefect": false,
+          "kinScore": 0.1015,
+          "vlmScore": 0.2603,
+          "fusedScore": 0.3354,
+          "note": "Low-motion / micro-motion span 'rotate lid' (idle=80%, p90=0.12m/s)"
+        },
+        {
+          "id": "fna_clean_10",
+          "episodeHash": "696bcb97f64364413f890f50",
+          "isDefect": false,
+          "kinScore": 0.0896,
+          "vlmScore": 0.3895,
+          "fusedScore": 0.4442,
+          "note": "Low-motion / micro-motion span 'compact soil in plant pot with too' (idle=79%, p90=0.09m/s)"
+        },
+        {
+          "id": "fna_clean_11",
+          "episodeHash": "696b7a03d1a6773989721bf7",
+          "isDefect": false,
+          "kinScore": 0.074,
+          "vlmScore": 0.3895,
+          "fusedScore": 0.4347,
+          "note": "Low-motion / micro-motion span 'hold sticky card, hold stylus tool' (idle=78%, p90=0.10m/s)"
+        },
+        {
+          "id": "fna_clean_12",
+          "episodeHash": "6972c57bf759c9e8c92a617d",
+          "isDefect": false,
+          "kinScore": 0.1227,
+          "vlmScore": 0.2487,
+          "fusedScore": 0.3409,
+          "note": "Low-motion / micro-motion span 'rotate lid' (idle=77%, p90=0.14m/s)"
+        },
+        {
+          "id": "fna_clean_13",
+          "episodeHash": "696bc3982a9a68766920de00",
+          "isDefect": false,
+          "kinScore": 0.0736,
+          "vlmScore": 0.3895,
+          "fusedScore": 0.4344,
+          "note": "Low-motion / micro-motion span 'cut edge of fabric with scissors' (idle=77%, p90=0.07m/s)"
+        },
+        {
+          "id": "fna_clean_14",
+          "episodeHash": "696ba9eeb17075c2c32fa726",
+          "isDefect": false,
+          "kinScore": 0.075,
+          "vlmScore": 0.3895,
+          "fusedScore": 0.4353,
+          "note": "Low-motion / micro-motion span 'place tweezers on table, pick up m' (idle=77%, p90=0.07m/s)"
+        },
+        {
+          "id": "fna_clean_15",
+          "episodeHash": "696da38bd0d963e7237523ad",
+          "isDefect": false,
+          "kinScore": 0.0723,
+          "vlmScore": 0.3895,
+          "fusedScore": 0.4336,
+          "note": "Low-motion / micro-motion span 'fill syringe with liquid from meas' (idle=76%, p90=0.06m/s)"
+        },
+        {
+          "id": "fna_clean_16",
+          "episodeHash": "696ba9eeb17075c2c32fa726",
+          "isDefect": false,
+          "kinScore": 0.0864,
+          "vlmScore": 0.3895,
+          "fusedScore": 0.4422,
+          "note": "Low-motion / micro-motion span 'test circuit board with multimeter' (idle=73%, p90=0.08m/s)"
+        },
+        {
+          "id": "fna_clean_17",
+          "episodeHash": "696ba3bad9a2a4e1bf836b8d",
+          "isDefect": false,
+          "kinScore": 0.0975,
+          "vlmScore": 0.3895,
+          "fusedScore": 0.449,
+          "note": "Low-motion / micro-motion span 'set tool screwdriver on the table ' (idle=72%, p90=0.10m/s)"
+        },
+        {
+          "id": "fna_clean_18",
+          "episodeHash": "69b332f9515f1ecf12131e16",
+          "isDefect": false,
+          "kinScore": 0.0996,
+          "vlmScore": 0.3895,
+          "fusedScore": 0.4503,
+          "note": "Low-motion / micro-motion span 'inject liquid into bottle, adjust ' (idle=72%, p90=0.08m/s)"
+        },
+        {
+          "id": "fna_clean_19",
+          "episodeHash": "69b49bf4827f8909e882675a",
+          "isDefect": false,
+          "kinScore": 0.0824,
+          "vlmScore": 0.3895,
+          "fusedScore": 0.4398,
+          "note": "Low-motion / micro-motion span 'transfer liquid into bottle with s' (idle=71%, p90=0.07m/s)"
+        },
+        {
+          "id": "fna_clean_20",
+          "episodeHash": "696bcc35c75cf6e4320e2a43",
+          "isDefect": false,
+          "kinScore": 0.1058,
+          "vlmScore": 0.3895,
+          "fusedScore": 0.4541,
+          "note": "Low-motion / micro-motion span 'pick screwdriver, adjust screwdriv' (idle=70%, p90=0.12m/s)"
+        },
+        {
+          "id": "fna_clean_21",
+          "episodeHash": "69b575ac912b515c163d160d",
+          "isDefect": false,
+          "kinScore": 0.0992,
+          "vlmScore": 0.3895,
+          "fusedScore": 0.4501,
+          "note": "Low-motion / micro-motion span 'assemble components into a pen and' (idle=67%, p90=0.08m/s)"
+        },
+        {
+          "id": "fna_clean_22",
+          "episodeHash": "69b551919513882c035695d1",
+          "isDefect": false,
+          "kinScore": 0.1415,
+          "vlmScore": 0.3895,
+          "fusedScore": 0.4759,
+          "note": "Low-motion / micro-motion span 'tie nut to bolt' (idle=67%, p90=0.11m/s)"
+        },
+        {
+          "id": "fna_clean_23",
+          "episodeHash": "696bcc35c75cf6e4320e2a43",
+          "isDefect": false,
+          "kinScore": 0.094,
+          "vlmScore": 0.3895,
+          "fusedScore": 0.4469,
+          "note": "Low-motion / micro-motion span 'pick up and place watch part with ' (idle=65%, p90=0.07m/s)"
+        },
+        {
+          "id": "fna_clean_24",
+          "episodeHash": "696bafe2778afed01d13c909",
+          "isDefect": false,
+          "kinScore": 0.0828,
+          "vlmScore": 0.3895,
+          "fusedScore": 0.44,
+          "note": "Low-motion / micro-motion span 'pour liquid from graduated cylinde' (idle=65%, p90=0.03m/s)"
+        },
+        {
+          "id": "fna_clean_25",
+          "episodeHash": "69b4adc6f0f8027b635c76f4",
+          "isDefect": false,
+          "kinScore": 0.1387,
+          "vlmScore": 0.3068,
+          "fusedScore": 0.4029,
+          "note": "Low-motion / micro-motion span 'pick up scissors, cut labels from ' (idle=65%, p90=0.13m/s)"
+        },
+        {
+          "id": "fna_clean_26",
+          "episodeHash": "696da036f1b842325f9e8059",
+          "isDefect": false,
+          "kinScore": 0.1051,
+          "vlmScore": 0.3895,
+          "fusedScore": 0.4537,
+          "note": "Low-motion / micro-motion span 'test circuit board with multimeter' (idle=65%, p90=0.08m/s)"
+        },
+        {
+          "id": "fna_clean_27",
+          "episodeHash": "696e88c5f30588a493c07e62",
+          "isDefect": false,
+          "kinScore": 0.1158,
+          "vlmScore": 0.2108,
+          "fusedScore": 0.3022,
+          "note": "Low-motion / micro-motion span 'pick up block, remove scrap, clean' (idle=65%, p90=0.10m/s)"
+        },
+        {
+          "id": "fna_clean_28",
+          "episodeHash": "69b52c604e58e40d05210853",
+          "isDefect": false,
+          "kinScore": 0.178,
+          "vlmScore": 0.3895,
+          "fusedScore": 0.4982,
+          "note": "Low-motion / micro-motion span 'wipe shoe with cloth' (idle=64%, p90=0.13m/s)"
+        },
+        {
+          "id": "fna_clean_29",
+          "episodeHash": "69b49385ba67778804afbd2a",
+          "isDefect": false,
+          "kinScore": 0.2385,
+          "vlmScore": 0.4632,
+          "fusedScore": 0.5912,
+          "note": "Low-motion / micro-motion span 'wipe candle with cloth, place cand' (idle=64%, p90=0.22m/s)"
+        }
+      ]
+    },
+    {
+      "defectId": "ghost_oov",
+      "label": "Ghost Out-of-View Hand",
+      "taxonomy": "visible_omission",
+      "nPositives": 30,
+      "nNegatives": 30,
+      "kinematicsAuroc": 1.0,
+      "vlmAuroc": 0.5672,
+      "fusedAuroc": 1.0,
+      "kinematicsRecallAt5Fpr": 1.0,
+      "vlmRecallAt5Fpr": 0.1667,
+      "fusedRecallAt5Fpr": 1.0,
+      "whyModalitiesComplement": "Exact 640×360 camera-intrinsics projection catches 0/21-joint off-screen phantom skeletons where 224×224 static VLMs lose border visibility.",
+      "samples": [
+        {
+          "id": "oov_pos_00",
+          "episodeHash": "69716a85a3492b577d5cab5a",
+          "isDefect": true,
+          "kinScore": 0.9995,
+          "vlmScore": 0.4378,
+          "fusedScore": 0.9997,
+          "note": "Ghost OOV hand (76.3% frames 0/21 joints in 640x360) during 'place screwdriver on table'"
+        },
+        {
+          "id": "oov_pos_01",
+          "episodeHash": "69716a85a3492b577d5cab5a",
+          "isDefect": true,
+          "kinScore": 0.9977,
+          "vlmScore": 0.4378,
+          "fusedScore": 0.9987,
+          "note": "Ghost OOV hand (52.0% frames 0/21 joints in 640x360) during 'place plug in cardboard box, pic'"
+        },
+        {
+          "id": "oov_pos_02",
+          "episodeHash": "696d980fd1d395fa4960af68",
+          "isDefect": true,
+          "kinScore": 0.9943,
+          "vlmScore": 0.3833,
+          "fusedScore": 0.9965,
+          "note": "Ghost OOV hand (35.8% frames 0/21 joints in 640x360) during 'hold screwdriver, place metal br'"
+        },
+        {
+          "id": "oov_pos_03",
+          "episodeHash": "696ce820c14d3f6041dd6aeb",
+          "isDefect": true,
+          "kinScore": 0.967,
+          "vlmScore": 0.3225,
+          "fusedScore": 0.9776,
+          "note": "Ghost OOV hand (27.6% frames 0/21 joints in 640x360) during 'adjust yellow paper'"
+        },
+        {
+          "id": "oov_pos_04",
+          "episodeHash": "69b92dedfe5dea81e8054629",
+          "isDefect": true,
+          "kinScore": 0.963,
+          "vlmScore": 0.2934,
+          "fusedScore": 0.9739,
+          "note": "Ghost OOV hand (22.5% frames 0/21 joints in 640x360) during 'shake pot, place pot on rack'"
+        },
+        {
+          "id": "oov_pos_05",
+          "episodeHash": "696ba9eeb17075c2c32fa726",
+          "isDefect": true,
+          "kinScore": 0.9389,
+          "vlmScore": 0.4185,
+          "fusedScore": 0.9645,
+          "note": "Ghost OOV hand (20.4% frames 0/21 joints in 640x360) during 'hold multimeter, pick up tweezer'"
+        },
+        {
+          "id": "oov_pos_06",
+          "episodeHash": "696b7a03d1a6773989721bf7",
+          "isDefect": true,
+          "kinScore": 0.8828,
+          "vlmScore": 0.3652,
+          "fusedScore": 0.9256,
+          "note": "Ghost OOV hand (8.8% frames 0/21 joints in 640x360) during 'pick up beards from plate and pl'"
+        },
+        {
+          "id": "oov_pos_07",
+          "episodeHash": "696bbadd4292c4c779912434",
+          "isDefect": true,
+          "kinScore": 0.8401,
+          "vlmScore": 0.3591,
+          "fusedScore": 0.8975,
+          "note": "Ghost OOV hand (7.7% frames 0/21 joints in 640x360) during 'pick up metal cup from basket, p'"
+        },
+        {
+          "id": "oov_pos_08",
+          "episodeHash": "6a44648438fbc2c088cee2a8",
+          "isDefect": true,
+          "kinScore": 0.8502,
+          "vlmScore": 0.3915,
+          "fusedScore": 0.9088,
+          "note": "Ghost OOV hand (7.1% frames 0/21 joints in 640x360) during 'Hang various items of clothing o'"
+        },
+        {
+          "id": "oov_pos_09",
+          "episodeHash": "69b1cd9aa54d92d7ca5c8845",
+          "isDefect": true,
+          "kinScore": 0.8762,
+          "vlmScore": 0.3406,
+          "fusedScore": 0.9184,
+          "note": "Ghost OOV hand (5.9% frames 0/21 joints in 640x360) during 'place bottles on table'"
+        },
+        {
+          "id": "oov_pos_10",
+          "episodeHash": "692e96e5567c97525f401381",
+          "isDefect": true,
+          "kinScore": 0.8928,
+          "vlmScore": 0.3585,
+          "fusedScore": 0.9312,
+          "note": "Ghost OOV hand (4.2% frames 0/21 joints in 640x360) during 'fold black garment'"
+        },
+        {
+          "id": "oov_pos_11",
+          "episodeHash": "6a326ae1d13b824810aaf194",
+          "isDefect": true,
+          "kinScore": 0.7753,
+          "vlmScore": 0.3207,
+          "fusedScore": 0.8474,
+          "note": "Ghost OOV hand (3.9% frames 0/21 joints in 640x360) during 'Hanging shirts on a clothes rack'"
+        },
+        {
+          "id": "oov_pos_12",
+          "episodeHash": "696e85d83fd4b5d896cd251f",
+          "isDefect": true,
+          "kinScore": 0.7824,
+          "vlmScore": 0.3396,
+          "fusedScore": 0.8563,
+          "note": "Ghost OOV hand (3.3% frames 0/21 joints in 640x360) during 'pick up wrappers from bag'"
+        },
+        {
+          "id": "oov_pos_13",
+          "episodeHash": "6a3aac8201274b663baa80cb",
+          "isDefect": true,
+          "kinScore": 0.8163,
+          "vlmScore": 0.3863,
+          "fusedScore": 0.8873,
+          "note": "Ghost OOV hand (2.8% frames 0/21 joints in 640x360) during 'Hanging various clothes from a l'"
+        },
+        {
+          "id": "oov_pos_14",
+          "episodeHash": "6a2d55ae36a7490f945b9af7",
+          "isDefect": true,
+          "kinScore": 0.8007,
+          "vlmScore": 0.3529,
+          "fusedScore": 0.871,
+          "note": "Ghost OOV hand (2.5% frames 0/21 joints in 640x360) during 'Hanging wet laundry items on clo'"
+        },
+        {
+          "id": "oov_pos_15",
+          "episodeHash": "6a32b559274b5b6976c1e19c",
+          "isDefect": true,
+          "kinScore": 0.7371,
+          "vlmScore": 0.3552,
+          "fusedScore": 0.8305,
+          "note": "Ghost OOV hand (2.1% frames 0/21 joints in 640x360) during 'Hanging a lace cardigan on a han'"
+        },
+        {
+          "id": "oov_pos_16",
+          "episodeHash": "6a2e5072c065a354bc26824d",
+          "isDefect": true,
+          "kinScore": 0.7416,
+          "vlmScore": 0.367,
+          "fusedScore": 0.8364,
+          "note": "Ghost OOV hand (2.0% frames 0/21 joints in 640x360) during 'Folding several items of clothin'"
+        },
+        {
+          "id": "oov_pos_17",
+          "episodeHash": "696ac826ba086f973109c984",
+          "isDefect": true,
+          "kinScore": 0.7622,
+          "vlmScore": 0.34,
+          "fusedScore": 0.8431,
+          "note": "Ghost OOV hand (1.8% frames 0/21 joints in 640x360) during 'reposition containers'"
+        },
+        {
+          "id": "oov_pos_18",
+          "episodeHash": "6a3ed0294deaa8a19f99dc76",
+          "isDefect": true,
+          "kinScore": 0.7263,
+          "vlmScore": 0.3905,
+          "fusedScore": 0.8332,
+          "note": "Ghost OOV hand (1.8% frames 0/21 joints in 640x360) during 'Hang black athletic jacket and w'"
+        },
+        {
+          "id": "oov_pos_19",
+          "episodeHash": "6970ea1340dfe8ecedbf84bf",
+          "isDefect": true,
+          "kinScore": 0.8242,
+          "vlmScore": 0.4031,
+          "fusedScore": 0.8951,
+          "note": "Ghost OOV hand (1.8% frames 0/21 joints in 640x360) during 'iron shirt, adjust iron'"
+        },
+        {
+          "id": "oov_pos_20",
+          "episodeHash": "69b1cd73c624fdc604dfeefb",
+          "isDefect": true,
+          "kinScore": 0.7276,
+          "vlmScore": 0.3876,
+          "fusedScore": 0.8332,
+          "note": "Ghost OOV hand (1.7% frames 0/21 joints in 640x360) during 'adjust circuit board'"
+        },
+        {
+          "id": "oov_pos_21",
+          "episodeHash": "6a3bf63ee813a9068ed3b63f",
+          "isDefect": true,
+          "kinScore": 0.7501,
+          "vlmScore": 0.3421,
+          "fusedScore": 0.8356,
+          "note": "Ghost OOV hand (1.1% frames 0/21 joints in 640x360) during 'Hanging shirts and garments on h'"
+        },
+        {
+          "id": "oov_pos_22",
+          "episodeHash": "6a416230a747b76ba945c675",
+          "isDefect": true,
+          "kinScore": 0.7262,
+          "vlmScore": 0.3368,
+          "fusedScore": 0.8184,
+          "note": "Ghost OOV hand (1.1% frames 0/21 joints in 640x360) during 'The person is hanging various it'"
+        },
+        {
+          "id": "oov_pos_23",
+          "episodeHash": "6a123ef301c35c4d8c816e45",
+          "isDefect": true,
+          "kinScore": 0.7295,
+          "vlmScore": 0.3695,
+          "fusedScore": 0.8294,
+          "note": "Ghost OOV hand (0.9% frames 0/21 joints in 640x360) during 'Hanging wet laundry onto plastic'"
+        },
+        {
+          "id": "oov_pos_24",
+          "episodeHash": "6a3b9da81d64eac2ef100369",
+          "isDefect": true,
+          "kinScore": 0.739,
+          "vlmScore": 0.3581,
+          "fusedScore": 0.8325,
+          "note": "Ghost OOV hand (0.9% frames 0/21 joints in 640x360) during 'The recorder sorts through a pil'"
+        },
+        {
+          "id": "oov_pos_25",
+          "episodeHash": "6a9cbaee9cffe34bd4ebd9a6",
+          "isDefect": true,
+          "kinScore": 0.7164,
+          "vlmScore": 0.4271,
+          "fusedScore": 0.8375,
+          "note": "Ghost OOV hand (0.8% frames 0/21 joints in 640x360) during 'The person sorts and organizes v'"
+        },
+        {
+          "id": "oov_pos_26",
+          "episodeHash": "6a3b484f1d5e67ebf942d2e5",
+          "isDefect": true,
+          "kinScore": 0.722,
+          "vlmScore": 0.3541,
+          "fusedScore": 0.8204,
+          "note": "Ghost OOV hand (0.8% frames 0/21 joints in 640x360) during 'Hanging various items of clothin'"
+        },
+        {
+          "id": "oov_pos_27",
+          "episodeHash": "6a39fc9a91f40cd0ec3bbd0f",
+          "isDefect": true,
+          "kinScore": 0.7138,
+          "vlmScore": 0.358,
+          "fusedScore": 0.8163,
+          "note": "Ghost OOV hand (0.7% frames 0/21 joints in 640x360) during 'Hanging clean laundry from a bas'"
+        },
+        {
+          "id": "oov_pos_28",
+          "episodeHash": "6aa0bc39ee176de40c706423",
+          "isDefect": true,
+          "kinScore": 0.7206,
+          "vlmScore": 0.3316,
+          "fusedScore": 0.8132,
+          "note": "Ghost OOV hand (0.5% frames 0/21 joints in 640x360) during 'The person coils a white electri'"
+        },
+        {
+          "id": "oov_pos_29",
+          "episodeHash": "6a465221f9744830bd8668a2",
+          "isDefect": true,
+          "kinScore": 0.7027,
+          "vlmScore": 0.3023,
+          "fusedScore": 0.7926,
+          "note": "Ghost OOV hand (0.3% frames 0/21 joints in 640x360) during 'The recorder takes various shirt'"
+        },
+        {
+          "id": "oov_neg_00",
+          "episodeHash": "696d980fd1d395fa4960af68",
+          "isDefect": false,
+          "kinScore": 0.4013,
+          "vlmScore": 0.3833,
+          "fusedScore": 0.6308,
+          "note": "In-view span (0% fully OOV, border-partial=100%)"
+        },
+        {
+          "id": "oov_neg_01",
+          "episodeHash": "696d980fd1d395fa4960af68",
+          "isDefect": false,
+          "kinScore": 0.3283,
+          "vlmScore": 0.3833,
+          "fusedScore": 0.5858,
+          "note": "In-view span (0% fully OOV, border-partial=82%)"
+        },
+        {
+          "id": "oov_neg_02",
+          "episodeHash": "696ce57da199224e8d662386",
+          "isDefect": false,
+          "kinScore": 0.2471,
+          "vlmScore": 0.3148,
+          "fusedScore": 0.4841,
+          "note": "In-view span (0% fully OOV, border-partial=60%)"
+        },
+        {
+          "id": "oov_neg_03",
+          "episodeHash": "69b68aac80012debc6d9729f",
+          "isDefect": false,
+          "kinScore": 0.2175,
+          "vlmScore": 0.3808,
+          "fusedScore": 0.5155,
+          "note": "In-view span (0% fully OOV, border-partial=51%)"
+        },
+        {
+          "id": "oov_neg_04",
+          "episodeHash": "69b68aac80012debc6d9729f",
+          "isDefect": false,
+          "kinScore": 0.2086,
+          "vlmScore": 0.3808,
+          "fusedScore": 0.51,
+          "note": "In-view span (0% fully OOV, border-partial=48%)"
+        },
+        {
+          "id": "oov_neg_05",
+          "episodeHash": "696ce57da199224e8d662386",
+          "isDefect": false,
+          "kinScore": 0.1884,
+          "vlmScore": 0.3148,
+          "fusedScore": 0.4439,
+          "note": "In-view span (0% fully OOV, border-partial=41%)"
+        },
+        {
+          "id": "oov_neg_06",
+          "episodeHash": "69b49385ba67778804afbd2a",
+          "isDefect": false,
+          "kinScore": 0.1831,
+          "vlmScore": 0.3972,
+          "fusedScore": 0.5076,
+          "note": "In-view span (0% fully OOV, border-partial=39%)"
+        },
+        {
+          "id": "oov_neg_07",
+          "episodeHash": "696d980fd1d395fa4960af68",
+          "isDefect": false,
+          "kinScore": 0.1792,
+          "vlmScore": 0.3833,
+          "fusedScore": 0.4938,
+          "note": "In-view span (0% fully OOV, border-partial=38%)"
+        },
+        {
+          "id": "oov_neg_08",
+          "episodeHash": "69b68aac80012debc6d9729f",
+          "isDefect": false,
+          "kinScore": 0.1652,
+          "vlmScore": 0.3808,
+          "fusedScore": 0.4831,
+          "note": "In-view span (0% fully OOV, border-partial=32%)"
+        },
+        {
+          "id": "oov_neg_09",
+          "episodeHash": "696d980fd1d395fa4960af68",
+          "isDefect": false,
+          "kinScore": 0.158,
+          "vlmScore": 0.3833,
+          "fusedScore": 0.4807,
+          "note": "In-view span (0% fully OOV, border-partial=29%)"
+        },
+        {
+          "id": "oov_neg_10",
+          "episodeHash": "69b1cd73c624fdc604dfeefb",
+          "isDefect": false,
+          "kinScore": 0.1578,
+          "vlmScore": 0.3876,
+          "fusedScore": 0.4842,
+          "note": "In-view span (0% fully OOV, border-partial=29%)"
+        },
+        {
+          "id": "oov_neg_11",
+          "episodeHash": "69b329028fc5ad3ed9337670",
+          "isDefect": false,
+          "kinScore": 0.171,
+          "vlmScore": 0.3937,
+          "fusedScore": 0.4974,
+          "note": "In-view span (0% fully OOV, border-partial=35%)"
+        },
+        {
+          "id": "oov_neg_12",
+          "episodeHash": "696ce820c14d3f6041dd6aeb",
+          "isDefect": false,
+          "kinScore": 0.1394,
+          "vlmScore": 0.3225,
+          "fusedScore": 0.4169,
+          "note": "In-view span (0% fully OOV, border-partial=21%)"
+        },
+        {
+          "id": "oov_neg_13",
+          "episodeHash": "69b4bee26e1591125967e8aa",
+          "isDefect": false,
+          "kinScore": 0.1379,
+          "vlmScore": 0.3095,
+          "fusedScore": 0.4047,
+          "note": "In-view span (0% fully OOV, border-partial=20%)"
+        },
+        {
+          "id": "oov_neg_14",
+          "episodeHash": "69b92dedfe5dea81e8054629",
+          "isDefect": false,
+          "kinScore": 0.1279,
+          "vlmScore": 0.2934,
+          "fusedScore": 0.3838,
+          "note": "In-view span (0% fully OOV, border-partial=16%)"
+        },
+        {
+          "id": "oov_neg_15",
+          "episodeHash": "69b51ff8f83765e0c840d35f",
+          "isDefect": false,
+          "kinScore": 0.0998,
+          "vlmScore": 0.3255,
+          "fusedScore": 0.3928,
+          "note": "In-view span (0% fully OOV, border-partial=0%)"
+        },
+        {
+          "id": "oov_neg_16",
+          "episodeHash": "696baeb879188f9419302990",
+          "isDefect": false,
+          "kinScore": 0.0998,
+          "vlmScore": 0.3476,
+          "fusedScore": 0.4127,
+          "note": "In-view span (0% fully OOV, border-partial=0%)"
+        },
+        {
+          "id": "oov_neg_17",
+          "episodeHash": "69b238ec6ca89c92ccabbf85",
+          "isDefect": false,
+          "kinScore": 0.0998,
+          "vlmScore": 0.349,
+          "fusedScore": 0.414,
+          "note": "In-view span (0% fully OOV, border-partial=0%)"
+        },
+        {
+          "id": "oov_neg_18",
+          "episodeHash": "696ce57da199224e8d662386",
+          "isDefect": false,
+          "kinScore": 0.1117,
+          "vlmScore": 0.3148,
+          "fusedScore": 0.3913,
+          "note": "In-view span (0% fully OOV, border-partial=7%)"
+        },
+        {
+          "id": "oov_neg_19",
+          "episodeHash": "696b9ee22efe1549985cf854",
+          "isDefect": false,
+          "kinScore": 0.0998,
+          "vlmScore": 0.3649,
+          "fusedScore": 0.4283,
+          "note": "In-view span (0% fully OOV, border-partial=0%)"
+        },
+        {
+          "id": "oov_neg_20",
+          "episodeHash": "6972c57bf759c9e8c92a617d",
+          "isDefect": false,
+          "kinScore": 0.0998,
+          "vlmScore": 0.3471,
+          "fusedScore": 0.4123,
+          "note": "In-view span (0% fully OOV, border-partial=0%)"
+        },
+        {
+          "id": "oov_neg_21",
+          "episodeHash": "69b5336c9e5d189b4aae8437",
+          "isDefect": false,
+          "kinScore": 0.0998,
+          "vlmScore": 0.3613,
+          "fusedScore": 0.425,
+          "note": "In-view span (0% fully OOV, border-partial=0%)"
+        },
+        {
+          "id": "oov_neg_22",
+          "episodeHash": "696b4ac628ab12fee3734eb3",
+          "isDefect": false,
+          "kinScore": 0.0998,
+          "vlmScore": 0.4132,
+          "fusedScore": 0.4718,
+          "note": "In-view span (0% fully OOV, border-partial=0%)"
+        },
+        {
+          "id": "oov_neg_23",
+          "episodeHash": "696d9e60cdaff5670111cd9f",
+          "isDefect": false,
+          "kinScore": 0.0998,
+          "vlmScore": 0.3504,
+          "fusedScore": 0.4152,
+          "note": "In-view span (0% fully OOV, border-partial=0%)"
+        },
+        {
+          "id": "oov_neg_24",
+          "episodeHash": "69b5336c9e5d189b4aae8437",
+          "isDefect": false,
+          "kinScore": 0.0998,
+          "vlmScore": 0.3613,
+          "fusedScore": 0.425,
+          "note": "In-view span (0% fully OOV, border-partial=0%)"
+        },
+        {
+          "id": "oov_neg_25",
+          "episodeHash": "696dd1fd73a971419ff9fe01",
+          "isDefect": false,
+          "kinScore": 0.0998,
+          "vlmScore": 0.3479,
+          "fusedScore": 0.413,
+          "note": "In-view span (0% fully OOV, border-partial=0%)"
+        },
+        {
+          "id": "oov_neg_26",
+          "episodeHash": "696dd1fd73a971419ff9fe01",
+          "isDefect": false,
+          "kinScore": 0.0998,
+          "vlmScore": 0.3479,
+          "fusedScore": 0.413,
+          "note": "In-view span (0% fully OOV, border-partial=0%)"
+        },
+        {
+          "id": "oov_neg_27",
+          "episodeHash": "696dd1fd73a971419ff9fe01",
+          "isDefect": false,
+          "kinScore": 0.0998,
+          "vlmScore": 0.3479,
+          "fusedScore": 0.413,
+          "note": "In-view span (0% fully OOV, border-partial=0%)"
+        },
+        {
+          "id": "oov_neg_28",
+          "episodeHash": "6972c57bf759c9e8c92a617d",
+          "isDefect": false,
+          "kinScore": 0.0998,
+          "vlmScore": 0.3471,
+          "fusedScore": 0.4123,
+          "note": "In-view span (0% fully OOV, border-partial=0%)"
+        },
+        {
+          "id": "oov_neg_29",
+          "episodeHash": "696ce57da199224e8d662386",
+          "isDefect": false,
+          "kinScore": 0.0998,
+          "vlmScore": 0.3148,
+          "fusedScore": 0.3832,
+          "note": "In-view span (0% fully OOV, border-partial=0%)"
+        }
+      ]
+    },
+    {
+      "defectId": "span_collapse",
+      "label": "Whole-Clip Span Collapse",
+      "taxonomy": "visible_omission",
+      "nPositives": 30,
+      "nNegatives": 30,
+      "kinematicsAuroc": 0.9978,
+      "vlmAuroc": 0.7933,
+      "fusedAuroc": 1.0,
+      "kinematicsRecallAt5Fpr": 0.9667,
+      "vlmRecallAt5Fpr": 0.3333,
+      "fusedRecallAt5Fpr": 1.0,
+      "whyModalitiesComplement": "Span duration & multi-phase motion density flag monolithic §8.1 copies (144 mono + 69b1c3d0); SigLIP measures temporal alignment dispersion.",
+      "samples": [
+        {
+          "id": "col_pos_00",
+          "episodeHash": "69b1c3d03780875f4907ba3c",
+          "isDefect": true,
+          "kinScore": 0.5971,
+          "vlmScore": 0.6924,
+          "fusedScore": 0.8761,
+          "note": "Collapsed 1-span episode (40.6s/span, eq_task_desc=False)"
+        },
+        {
+          "id": "col_pos_01",
+          "episodeHash": "6a32122a33303700bd78a818",
+          "isDefect": true,
+          "kinScore": 0.9707,
+          "vlmScore": 0.6051,
+          "fusedScore": 0.9884,
+          "note": "Collapsed 1-span episode (77.2s/span, eq_task_desc=True)"
+        },
+        {
+          "id": "col_pos_02",
+          "episodeHash": "6a39c2277d124c46650bd46d",
+          "isDefect": true,
+          "kinScore": 0.9981,
+          "vlmScore": 0.4883,
+          "fusedScore": 0.999,
+          "note": "Collapsed 1-span episode (109.8s/span, eq_task_desc=True)"
+        },
+        {
+          "id": "col_pos_03",
+          "episodeHash": "6a49aceec6bea877b5a0b034",
+          "isDefect": true,
+          "kinScore": 0.9981,
+          "vlmScore": 0.4213,
+          "fusedScore": 0.9989,
+          "note": "Collapsed 1-span episode (110.0s/span, eq_task_desc=True)"
+        },
+        {
+          "id": "col_pos_04",
+          "episodeHash": "6aa3c974e26bed54237c2f1a",
+          "isDefect": true,
+          "kinScore": 0.9983,
+          "vlmScore": 0.4207,
+          "fusedScore": 0.999,
+          "note": "Collapsed 1-span episode (111.0s/span, eq_task_desc=True)"
+        },
+        {
+          "id": "col_pos_05",
+          "episodeHash": "6a444ad3ffb569b2f77ea290",
+          "isDefect": true,
+          "kinScore": 0.9523,
+          "vlmScore": 0.7418,
+          "fusedScore": 0.9877,
+          "note": "Collapsed 1-span episode (71.2s/span, eq_task_desc=True)"
+        },
+        {
+          "id": "col_pos_06",
+          "episodeHash": "6a464ac70bc43f00bac9372c",
+          "isDefect": true,
+          "kinScore": 0.9971,
+          "vlmScore": 0.5556,
+          "fusedScore": 0.9987,
+          "note": "Collapsed 1-span episode (104.9s/span, eq_task_desc=True)"
+        },
+        {
+          "id": "col_pos_07",
+          "episodeHash": "6aa0bc39ee176de40c706423",
+          "isDefect": true,
+          "kinScore": 0.9957,
+          "vlmScore": 0.6067,
+          "fusedScore": 0.9983,
+          "note": "Collapsed 1-span episode (100.0s/span, eq_task_desc=True)"
+        },
+        {
+          "id": "col_pos_08",
+          "episodeHash": "6a3aaa50e0c42ab8754bd9fb",
+          "isDefect": true,
+          "kinScore": 0.9992,
+          "vlmScore": 0.5183,
+          "fusedScore": 0.9996,
+          "note": "Collapsed 1-span episode (119.6s/span, eq_task_desc=True)"
+        },
+        {
+          "id": "col_pos_09",
+          "episodeHash": "6a31256fe8553fae19de8739",
+          "isDefect": true,
+          "kinScore": 0.9992,
+          "vlmScore": 0.4463,
+          "fusedScore": 0.9996,
+          "note": "Collapsed 1-span episode (119.6s/span, eq_task_desc=True)"
+        },
+        {
+          "id": "col_pos_10",
+          "episodeHash": "6a94177c393c029f7c50f66d",
+          "isDefect": true,
+          "kinScore": 0.9991,
+          "vlmScore": 0.5906,
+          "fusedScore": 0.9996,
+          "note": "Collapsed 1-span episode (118.0s/span, eq_task_desc=True)"
+        },
+        {
+          "id": "col_pos_11",
+          "episodeHash": "6aa4168a0416bde50a82da42",
+          "isDefect": true,
+          "kinScore": 0.9944,
+          "vlmScore": 0.2959,
+          "fusedScore": 0.9961,
+          "note": "Collapsed 1-span episode (97.0s/span, eq_task_desc=True)"
+        },
+        {
+          "id": "col_pos_12",
+          "episodeHash": "6a3b9da81d64eac2ef100369",
+          "isDefect": true,
+          "kinScore": 0.9991,
+          "vlmScore": 0.7664,
+          "fusedScore": 0.9998,
+          "note": "Collapsed 1-span episode (117.9s/span, eq_task_desc=True)"
+        },
+        {
+          "id": "col_pos_13",
+          "episodeHash": "6a89efe0ed2739b9cf14fb58",
+          "isDefect": true,
+          "kinScore": 0.999,
+          "vlmScore": 0.4114,
+          "fusedScore": 0.9994,
+          "note": "Collapsed 1-span episode (117.0s/span, eq_task_desc=True)"
+        },
+        {
+          "id": "col_pos_14",
+          "episodeHash": "6a3ed0294deaa8a19f99dc76",
+          "isDefect": true,
+          "kinScore": 0.9988,
+          "vlmScore": 0.8451,
+          "fusedScore": 0.9998,
+          "note": "Collapsed 1-span episode (114.7s/span, eq_task_desc=True)"
+        },
+        {
+          "id": "col_pos_15",
+          "episodeHash": "6a17decc16ac285af74259d8",
+          "isDefect": true,
+          "kinScore": 0.9956,
+          "vlmScore": 0.5927,
+          "fusedScore": 0.9982,
+          "note": "Collapsed 1-span episode (99.7s/span, eq_task_desc=True)"
+        },
+        {
+          "id": "col_pos_16",
+          "episodeHash": "6a9911b8190a303321c930be",
+          "isDefect": true,
+          "kinScore": 0.9988,
+          "vlmScore": 0.6063,
+          "fusedScore": 0.9995,
+          "note": "Collapsed 1-span episode (115.0s/span, eq_task_desc=True)"
+        },
+        {
+          "id": "col_pos_17",
+          "episodeHash": "6aa3de358793ba7e72dff485",
+          "isDefect": true,
+          "kinScore": 0.9677,
+          "vlmScore": 0.5367,
+          "fusedScore": 0.985,
+          "note": "Collapsed 1-span episode (76.0s/span, eq_task_desc=True)"
+        },
+        {
+          "id": "col_pos_18",
+          "episodeHash": "6a1d3609ec841f9dd4b77775",
+          "isDefect": true,
+          "kinScore": 0.9971,
+          "vlmScore": 0.7177,
+          "fusedScore": 0.9992,
+          "note": "Collapsed 1-span episode (104.7s/span, eq_task_desc=True)"
+        },
+        {
+          "id": "col_pos_19",
+          "episodeHash": "6a9b602cc98e3bedcc136a5b",
+          "isDefect": true,
+          "kinScore": 0.9988,
+          "vlmScore": 0.6448,
+          "fusedScore": 0.9996,
+          "note": "Collapsed 1-span episode (115.0s/span, eq_task_desc=True)"
+        },
+        {
+          "id": "col_pos_20",
+          "episodeHash": "6a3aac8201274b663baa80cb",
+          "isDefect": true,
+          "kinScore": 0.996,
+          "vlmScore": 0.4838,
+          "fusedScore": 0.9979,
+          "note": "Collapsed 1-span episode (100.9s/span, eq_task_desc=True)"
+        },
+        {
+          "id": "col_pos_21",
+          "episodeHash": "6a9cd6c60207ad8b3fb67cc0",
+          "isDefect": true,
+          "kinScore": 0.9988,
+          "vlmScore": 0.663,
+          "fusedScore": 0.9996,
+          "note": "Collapsed 1-span episode (115.0s/span, eq_task_desc=True)"
+        },
+        {
+          "id": "col_pos_22",
+          "episodeHash": "6a99ac96bfbe0f11eb1f99de",
+          "isDefect": true,
+          "kinScore": 0.9949,
+          "vlmScore": 0.4402,
+          "fusedScore": 0.9971,
+          "note": "Collapsed 1-span episode (98.0s/span, eq_task_desc=True)"
+        },
+        {
+          "id": "col_pos_23",
+          "episodeHash": "6a9cd354abfa6f291d8023bc",
+          "isDefect": true,
+          "kinScore": 0.9988,
+          "vlmScore": 0.5496,
+          "fusedScore": 0.9995,
+          "note": "Collapsed 1-span episode (115.0s/span, eq_task_desc=True)"
+        },
+        {
+          "id": "col_pos_24",
+          "episodeHash": "6a3ab104ae6f15c582500e2e",
+          "isDefect": true,
+          "kinScore": 0.9142,
+          "vlmScore": 0.4619,
+          "fusedScore": 0.9538,
+          "note": "Collapsed 1-span episode (63.8s/span, eq_task_desc=True)"
+        },
+        {
+          "id": "col_pos_25",
+          "episodeHash": "6a96ce7a70ad4a5cdc72301c",
+          "isDefect": true,
+          "kinScore": 0.9982,
+          "vlmScore": 0.6126,
+          "fusedScore": 0.9993,
+          "note": "Collapsed 1-span episode (110.0s/span, eq_task_desc=True)"
+        },
+        {
+          "id": "col_pos_26",
+          "episodeHash": "6a49c5a29d788206b2872894",
+          "isDefect": true,
+          "kinScore": 0.9981,
+          "vlmScore": 0.5882,
+          "fusedScore": 0.9992,
+          "note": "Collapsed 1-span episode (109.8s/span, eq_task_desc=True)"
+        },
+        {
+          "id": "col_pos_27",
+          "episodeHash": "6a1c5d503950d9058c5a7943",
+          "isDefect": true,
+          "kinScore": 0.9956,
+          "vlmScore": 0.7771,
+          "fusedScore": 0.999,
+          "note": "Collapsed 1-span episode (99.8s/span, eq_task_desc=True)"
+        },
+        {
+          "id": "col_pos_28",
+          "episodeHash": "6a91766c6cee1826a23ef847",
+          "isDefect": true,
+          "kinScore": 0.9905,
+          "vlmScore": 0.4943,
+          "fusedScore": 0.9952,
+          "note": "Collapsed 1-span episode (90.7s/span, eq_task_desc=True)"
+        },
+        {
+          "id": "col_pos_29",
+          "episodeHash": "6a2d53477ef735aa7d75dee9",
+          "isDefect": true,
+          "kinScore": 0.9951,
+          "vlmScore": 0.8466,
+          "fusedScore": 0.9992,
+          "note": "Collapsed 1-span episode (98.5s/span, eq_task_desc=True)"
+        },
+        {
+          "id": "col_neg_00",
+          "episodeHash": "692eb0ac7641010d043547fc",
+          "isDefect": false,
+          "kinScore": 0.0869,
+          "vlmScore": 0.6101,
+          "fusedScore": 0.644,
+          "note": "Properly scaled episode (1 spans, mean 8.3s/span)"
+        },
+        {
+          "id": "col_neg_01",
+          "episodeHash": "692fe9a823495751654da5e2",
+          "isDefect": false,
+          "kinScore": 0.1097,
+          "vlmScore": 0.413,
+          "fusedScore": 0.4774,
+          "note": "Properly scaled episode (1 spans, mean 11.4s/span)"
+        },
+        {
+          "id": "col_neg_02",
+          "episodeHash": "69b329028fc5ad3ed9337670",
+          "isDefect": false,
+          "kinScore": 0.1718,
+          "vlmScore": 0.4912,
+          "fusedScore": 0.5786,
+          "note": "Properly scaled episode (4 spans, mean 17.5s/span)"
+        },
+        {
+          "id": "col_neg_03",
+          "episodeHash": "692b88de695f4536e4f44bd7",
+          "isDefect": false,
+          "kinScore": 0.0557,
+          "vlmScore": 0.3608,
+          "fusedScore": 0.3964,
+          "note": "Properly scaled episode (33 spans, mean 2.7s/span)"
+        },
+        {
+          "id": "col_neg_04",
+          "episodeHash": "69ba00995ce896083ab0d6fe",
+          "isDefect": false,
+          "kinScore": 0.7003,
+          "vlmScore": 0.5623,
+          "fusedScore": 0.8688,
+          "note": "Properly scaled episode (2 spans, mean 46.0s/span)"
+        },
+        {
+          "id": "col_neg_05",
+          "episodeHash": "69716a85a3492b577d5cab5a",
+          "isDefect": false,
+          "kinScore": 0.0677,
+          "vlmScore": 0.5694,
+          "fusedScore": 0.5986,
+          "note": "Properly scaled episode (23 spans, mean 5.2s/span)"
+        },
+        {
+          "id": "col_neg_06",
+          "episodeHash": "69b4d1dc7b8718172195a2c7",
+          "isDefect": false,
+          "kinScore": 0.223,
+          "vlmScore": 0.3172,
+          "fusedScore": 0.4695,
+          "note": "Properly scaled episode (4 spans, mean 21.3s/span)"
+        },
+        {
+          "id": "col_neg_07",
+          "episodeHash": "69b1c91366e2cf554104fb38",
+          "isDefect": false,
+          "kinScore": 0.3735,
+          "vlmScore": 0.05,
+          "fusedScore": 0.4048,
+          "note": "Properly scaled episode (2 spans, mean 29.9s/span)"
+        },
+        {
+          "id": "col_neg_08",
+          "episodeHash": "696d90413bf8e39ce3da3191",
+          "isDefect": false,
+          "kinScore": 0.0985,
+          "vlmScore": 0.4148,
+          "fusedScore": 0.4724,
+          "note": "Properly scaled episode (9 spans, mean 9.9s/span)"
+        },
+        {
+          "id": "col_neg_09",
+          "episodeHash": "69b690c0feb7201350c76c2e",
+          "isDefect": false,
+          "kinScore": 0.2224,
+          "vlmScore": 0.05,
+          "fusedScore": 0.2613,
+          "note": "Properly scaled episode (3 spans, mean 21.3s/span)"
+        },
+        {
+          "id": "col_neg_10",
+          "episodeHash": "69b1cd9aa54d92d7ca5c8845",
+          "isDefect": false,
+          "kinScore": 0.0988,
+          "vlmScore": 0.2393,
+          "fusedScore": 0.3145,
+          "note": "Properly scaled episode (6 spans, mean 10.0s/span)"
+        },
+        {
+          "id": "col_neg_11",
+          "episodeHash": "696e2de52040d53792cdef04",
+          "isDefect": false,
+          "kinScore": 0.0682,
+          "vlmScore": 0.381,
+          "fusedScore": 0.4232,
+          "note": "Properly scaled episode (19 spans, mean 5.2s/span)"
+        },
+        {
+          "id": "col_neg_12",
+          "episodeHash": "696da2221b41dc512e994a72",
+          "isDefect": false,
+          "kinScore": 0.4396,
+          "vlmScore": 0.3227,
+          "fusedScore": 0.6204,
+          "note": "Properly scaled episode (3 spans, mean 33.1s/span)"
+        },
+        {
+          "id": "col_neg_13",
+          "episodeHash": "696bd218a12eec59c7475529",
+          "isDefect": false,
+          "kinScore": 0.0919,
+          "vlmScore": 0.2561,
+          "fusedScore": 0.3245,
+          "note": "Properly scaled episode (11 spans, mean 9.0s/span)"
+        },
+        {
+          "id": "col_neg_14",
+          "episodeHash": "69b33c636d8e889d7aa560a6",
+          "isDefect": false,
+          "kinScore": 0.135,
+          "vlmScore": 0.1812,
+          "fusedScore": 0.2917,
+          "note": "Properly scaled episode (5 spans, mean 14.1s/span)"
+        },
+        {
+          "id": "col_neg_15",
+          "episodeHash": "69b5779c89deb7a84c2d5aa9",
+          "isDefect": false,
+          "kinScore": 0.1779,
+          "vlmScore": 0.1795,
+          "fusedScore": 0.3255,
+          "note": "Properly scaled episode (5 spans, mean 18.0s/span)"
+        },
+        {
+          "id": "col_neg_16",
+          "episodeHash": "696d326d960611157f73e768",
+          "isDefect": false,
+          "kinScore": 0.1071,
+          "vlmScore": 0.4946,
+          "fusedScore": 0.5487,
+          "note": "Properly scaled episode (9 spans, mean 11.0s/span)"
+        },
+        {
+          "id": "col_neg_17",
+          "episodeHash": "69b49385ba67778804afbd2a",
+          "isDefect": false,
+          "kinScore": 0.0951,
+          "vlmScore": 0.5891,
+          "fusedScore": 0.6282,
+          "note": "Properly scaled episode (8 spans, mean 9.5s/span)"
+        },
+        {
+          "id": "col_neg_18",
+          "episodeHash": "696bd06b4292c4c779912553",
+          "isDefect": false,
+          "kinScore": 0.1609,
+          "vlmScore": 0.526,
+          "fusedScore": 0.6023,
+          "note": "Properly scaled episode (6 spans, mean 16.6s/span)"
+        },
+        {
+          "id": "col_neg_19",
+          "episodeHash": "696b4ac628ab12fee3734eb3",
+          "isDefect": false,
+          "kinScore": 0.0776,
+          "vlmScore": 0.7451,
+          "fusedScore": 0.7649,
+          "note": "Properly scaled episode (13 spans, mean 6.9s/span)"
+        },
+        {
+          "id": "col_neg_20",
+          "episodeHash": "692e9bda21fc595fbe6f941d",
+          "isDefect": false,
+          "kinScore": 0.0664,
+          "vlmScore": 0.3722,
+          "fusedScore": 0.4139,
+          "note": "Properly scaled episode (3 spans, mean 4.9s/span)"
+        },
+        {
+          "id": "col_neg_21",
+          "episodeHash": "69b95c0ab2ef41e07b9ad410",
+          "isDefect": false,
+          "kinScore": 0.1557,
+          "vlmScore": 0.3117,
+          "fusedScore": 0.4189,
+          "note": "Properly scaled episode (6 spans, mean 16.1s/span)"
+        },
+        {
+          "id": "col_neg_22",
+          "episodeHash": "69b324e7bb1bd09a3f78a348",
+          "isDefect": false,
+          "kinScore": 0.1676,
+          "vlmScore": 0.4162,
+          "fusedScore": 0.514,
+          "note": "Properly scaled episode (4 spans, mean 17.1s/span)"
+        },
+        {
+          "id": "col_neg_23",
+          "episodeHash": "69b6d13832e80c30457f7423",
+          "isDefect": false,
+          "kinScore": 0.477,
+          "vlmScore": 0.5999,
+          "fusedScore": 0.7907,
+          "note": "Properly scaled episode (2 spans, mean 34.9s/span)"
+        },
+        {
+          "id": "col_neg_24",
+          "episodeHash": "69b4ae0c1cdb3cb1bcb163db",
+          "isDefect": false,
+          "kinScore": 0.204,
+          "vlmScore": 0.461,
+          "fusedScore": 0.571,
+          "note": "Properly scaled episode (4 spans, mean 20.0s/span)"
+        },
+        {
+          "id": "col_neg_25",
+          "episodeHash": "696dd1fd73a971419ff9fe01",
+          "isDefect": false,
+          "kinScore": 0.0825,
+          "vlmScore": 0.5797,
+          "fusedScore": 0.6144,
+          "note": "Properly scaled episode (13 spans, mean 7.7s/span)"
+        },
+        {
+          "id": "col_neg_26",
+          "episodeHash": "6973021473eb6661306ee486",
+          "isDefect": false,
+          "kinScore": 0.1123,
+          "vlmScore": 0.5212,
+          "fusedScore": 0.575,
+          "note": "Properly scaled episode (8 spans, mean 11.7s/span)"
+        },
+        {
+          "id": "col_neg_27",
+          "episodeHash": "696e811011a1ac2628c6055a",
+          "isDefect": false,
+          "kinScore": 0.7631,
+          "vlmScore": 0.2236,
+          "fusedScore": 0.8161,
+          "note": "Properly scaled episode (2 spans, mean 49.8s/span)"
+        },
+        {
+          "id": "col_neg_28",
+          "episodeHash": "696e74dd196b035bf4864fd8",
+          "isDefect": false,
+          "kinScore": 0.1221,
+          "vlmScore": 0.2514,
+          "fusedScore": 0.3428,
+          "note": "Properly scaled episode (7 spans, mean 12.8s/span)"
+        },
+        {
+          "id": "col_neg_29",
+          "episodeHash": "69b4ad425e849b9100ecc5b5",
+          "isDefect": false,
+          "kinScore": 0.0763,
+          "vlmScore": 0.471,
+          "fusedScore": 0.5114,
+          "note": "Properly scaled episode (12 spans, mean 6.7s/span)"
+        }
+      ]
+    },
+    {
+      "defectId": "wrong_hand",
+      "label": "Swapped Left/Right Hand",
+      "taxonomy": "silent_substitution",
+      "nPositives": 32,
+      "nNegatives": 32,
+      "kinematicsAuroc": 1.0,
+      "vlmAuroc": 0.5029,
+      "fusedAuroc": 1.0,
+      "kinematicsRecallAt5Fpr": 1.0,
+      "vlmRecallAt5Fpr": 0.0312,
+      "fusedRecallAt5Fpr": 1.0,
+      "whyModalitiesComplement": "Static SigLIP is left/right blind (near-chance AUROC on swapped hand prompts); 3D bimanual tip-path asymmetry catches wrong-hand substitutions cleanly.",
+      "samples": [
+        {
+          "id": "wh_pos_00",
+          "episodeHash": "69b4ebb6e51948e7b02d9f3f",
+          "isDefect": true,
+          "kinScore": 0.9289,
+          "vlmScore": 0.1733,
+          "fusedScore": 0.9412,
+          "note": "Swapped 'left hand' on right-dominant span (L=1.19m, R=5.52m; SigLIP Δ=-0.0025)"
+        },
+        {
+          "id": "wh_neg_00",
+          "episodeHash": "69b4ebb6e51948e7b02d9f3f",
+          "isDefect": false,
+          "kinScore": 0.0711,
+          "vlmScore": 0.1919,
+          "fusedScore": 0.2494,
+          "note": "Grounded 'right hand' (L=1.19m, R=5.52m; SigLIP Δ=+0.0025)"
+        },
+        {
+          "id": "wh_pos_01",
+          "episodeHash": "69b3430d911a770c69a48f3b",
+          "isDefect": true,
+          "kinScore": 0.9539,
+          "vlmScore": 0.1798,
+          "fusedScore": 0.9622,
+          "note": "Swapped 'left hand' on right-dominant span (L=0.89m, R=6.57m; SigLIP Δ=-0.0007)"
+        },
+        {
+          "id": "wh_neg_01",
+          "episodeHash": "69b3430d911a770c69a48f3b",
+          "isDefect": false,
+          "kinScore": 0.0461,
+          "vlmScore": 0.1851,
+          "fusedScore": 0.2227,
+          "note": "Grounded 'right hand' (L=0.89m, R=6.57m; SigLIP Δ=+0.0007)"
+        },
+        {
+          "id": "wh_pos_02",
+          "episodeHash": "69716a85a3492b577d5cab5a",
+          "isDefect": true,
+          "kinScore": 0.8862,
+          "vlmScore": 0.1795,
+          "fusedScore": 0.9066,
+          "note": "Swapped 'right hand' on left-dominant span (L=0.26m, R=0.07m; SigLIP Δ=-0.0008)"
+        },
+        {
+          "id": "wh_neg_02",
+          "episodeHash": "69716a85a3492b577d5cab5a",
+          "isDefect": false,
+          "kinScore": 0.1138,
+          "vlmScore": 0.1854,
+          "fusedScore": 0.2781,
+          "note": "Grounded 'left hand' (L=0.26m, R=0.07m; SigLIP Δ=+0.0008)"
+        },
+        {
+          "id": "wh_pos_03",
+          "episodeHash": "696d9ebe92f396e3ef80848b",
+          "isDefect": true,
+          "kinScore": 0.9606,
+          "vlmScore": 0.1885,
+          "fusedScore": 0.968,
+          "note": "Swapped 'left hand' on right-dominant span (L=0.04m, R=0.50m; SigLIP Δ=+0.0016)"
+        },
+        {
+          "id": "wh_neg_03",
+          "episodeHash": "696d9ebe92f396e3ef80848b",
+          "isDefect": false,
+          "kinScore": 0.0394,
+          "vlmScore": 0.1765,
+          "fusedScore": 0.2089,
+          "note": "Grounded 'right hand' (L=0.04m, R=0.50m; SigLIP Δ=-0.0016)"
+        },
+        {
+          "id": "wh_pos_04",
+          "episodeHash": "69b4ea917bc9e8b3eac05d8b",
+          "isDefect": true,
+          "kinScore": 0.8824,
+          "vlmScore": 0.1908,
+          "fusedScore": 0.9048,
+          "note": "Swapped 'right hand' on left-dominant span (L=8.36m, R=2.74m; SigLIP Δ=+0.0022)"
+        },
+        {
+          "id": "wh_neg_04",
+          "episodeHash": "69b4ea917bc9e8b3eac05d8b",
+          "isDefect": false,
+          "kinScore": 0.1176,
+          "vlmScore": 0.1744,
+          "fusedScore": 0.2715,
+          "note": "Grounded 'left hand' (L=8.36m, R=2.74m; SigLIP Δ=-0.0022)"
+        },
+        {
+          "id": "wh_pos_05",
+          "episodeHash": "69b92dedfe5dea81e8054629",
+          "isDefect": true,
+          "kinScore": 0.8799,
+          "vlmScore": 0.1806,
+          "fusedScore": 0.9016,
+          "note": "Swapped 'left hand' on right-dominant span (L=0.35m, R=1.08m; SigLIP Δ=-0.0005)"
+        },
+        {
+          "id": "wh_neg_05",
+          "episodeHash": "69b92dedfe5dea81e8054629",
+          "isDefect": false,
+          "kinScore": 0.1201,
+          "vlmScore": 0.1843,
+          "fusedScore": 0.2823,
+          "note": "Grounded 'right hand' (L=0.35m, R=1.08m; SigLIP Δ=+0.0005)"
+        },
+        {
+          "id": "wh_pos_06",
+          "episodeHash": "69b8921be48871cbcfdcd1a1",
+          "isDefect": true,
+          "kinScore": 0.9294,
+          "vlmScore": 0.1642,
+          "fusedScore": 0.941,
+          "note": "Swapped 'left hand' on right-dominant span (L=1.45m, R=6.79m; SigLIP Δ=-0.0051)"
+        },
+        {
+          "id": "wh_neg_06",
+          "episodeHash": "69b8921be48871cbcfdcd1a1",
+          "isDefect": false,
+          "kinScore": 0.0706,
+          "vlmScore": 0.2022,
+          "fusedScore": 0.2585,
+          "note": "Grounded 'right hand' (L=1.45m, R=6.79m; SigLIP Δ=+0.0051)"
+        },
+        {
+          "id": "wh_pos_07",
+          "episodeHash": "696ac826ba086f973109c984",
+          "isDefect": true,
+          "kinScore": 0.8837,
+          "vlmScore": 0.1754,
+          "fusedScore": 0.9041,
+          "note": "Swapped 'left hand' on right-dominant span (L=1.21m, R=3.75m; SigLIP Δ=-0.0019)"
+        },
+        {
+          "id": "wh_neg_07",
+          "episodeHash": "696ac826ba086f973109c984",
+          "isDefect": false,
+          "kinScore": 0.1163,
+          "vlmScore": 0.1896,
+          "fusedScore": 0.2838,
+          "note": "Grounded 'right hand' (L=1.21m, R=3.75m; SigLIP Δ=+0.0019)"
+        },
+        {
+          "id": "wh_pos_08",
+          "episodeHash": "696ac826ba086f973109c984",
+          "isDefect": true,
+          "kinScore": 0.8456,
+          "vlmScore": 0.1798,
+          "fusedScore": 0.8734,
+          "note": "Swapped 'left hand' on right-dominant span (L=1.58m, R=3.95m; SigLIP Δ=-0.0007)"
+        },
+        {
+          "id": "wh_neg_08",
+          "episodeHash": "696ac826ba086f973109c984",
+          "isDefect": false,
+          "kinScore": 0.1544,
+          "vlmScore": 0.1851,
+          "fusedScore": 0.3109,
+          "note": "Grounded 'right hand' (L=1.58m, R=3.95m; SigLIP Δ=+0.0007)"
+        },
+        {
+          "id": "wh_pos_09",
+          "episodeHash": "69b4ea917bc9e8b3eac05d8b",
+          "isDefect": true,
+          "kinScore": 0.8824,
+          "vlmScore": 0.1704,
+          "fusedScore": 0.9024,
+          "note": "Swapped 'left hand' on right-dominant span (L=3.38m, R=10.29m; SigLIP Δ=-0.0033)"
+        },
+        {
+          "id": "wh_neg_09",
+          "episodeHash": "69b4ea917bc9e8b3eac05d8b",
+          "isDefect": false,
+          "kinScore": 0.1176,
+          "vlmScore": 0.1951,
+          "fusedScore": 0.2898,
+          "note": "Grounded 'right hand' (L=3.38m, R=10.29m; SigLIP Δ=+0.0033)"
+        },
+        {
+          "id": "wh_pos_10",
+          "episodeHash": "696d9ebe92f396e3ef80848b",
+          "isDefect": true,
+          "kinScore": 0.9605,
+          "vlmScore": 0.1858,
+          "fusedScore": 0.9678,
+          "note": "Swapped 'left hand' on right-dominant span (L=0.07m, R=0.74m; SigLIP Δ=+0.0009)"
+        },
+        {
+          "id": "wh_neg_10",
+          "episodeHash": "696d9ebe92f396e3ef80848b",
+          "isDefect": false,
+          "kinScore": 0.0395,
+          "vlmScore": 0.1791,
+          "fusedScore": 0.2115,
+          "note": "Grounded 'right hand' (L=0.07m, R=0.74m; SigLIP Δ=-0.0009)"
+        },
+        {
+          "id": "wh_pos_11",
+          "episodeHash": "69b4a042e7e57ee3fa956c77",
+          "isDefect": true,
+          "kinScore": 0.9164,
+          "vlmScore": 0.1908,
+          "fusedScore": 0.9324,
+          "note": "Swapped 'left hand' on right-dominant span (L=1.71m, R=6.88m; SigLIP Δ=+0.0022)"
+        },
+        {
+          "id": "wh_neg_11",
+          "episodeHash": "69b4a042e7e57ee3fa956c77",
+          "isDefect": false,
+          "kinScore": 0.0836,
+          "vlmScore": 0.1744,
+          "fusedScore": 0.2434,
+          "note": "Grounded 'right hand' (L=1.71m, R=6.88m; SigLIP Δ=-0.0022)"
+        },
+        {
+          "id": "wh_pos_12",
+          "episodeHash": "696d9ebe92f396e3ef80848b",
+          "isDefect": true,
+          "kinScore": 0.9494,
+          "vlmScore": 0.1881,
+          "fusedScore": 0.9589,
+          "note": "Swapped 'right hand' on left-dominant span (L=0.43m, R=0.05m; SigLIP Δ=+0.0015)"
+        },
+        {
+          "id": "wh_neg_12",
+          "episodeHash": "696d9ebe92f396e3ef80848b",
+          "isDefect": false,
+          "kinScore": 0.0506,
+          "vlmScore": 0.1769,
+          "fusedScore": 0.2185,
+          "note": "Grounded 'left hand' (L=0.43m, R=0.05m; SigLIP Δ=-0.0015)"
+        },
+        {
+          "id": "wh_pos_13",
+          "episodeHash": "69716a85a3492b577d5cab5a",
+          "isDefect": true,
+          "kinScore": 0.8916,
+          "vlmScore": 0.1851,
+          "fusedScore": 0.9117,
+          "note": "Swapped 'right hand' on left-dominant span (L=1.12m, R=0.33m; SigLIP Δ=+0.0007)"
+        },
+        {
+          "id": "wh_neg_13",
+          "episodeHash": "69716a85a3492b577d5cab5a",
+          "isDefect": false,
+          "kinScore": 0.1084,
+          "vlmScore": 0.1798,
+          "fusedScore": 0.2687,
+          "note": "Grounded 'left hand' (L=1.12m, R=0.33m; SigLIP Δ=-0.0007)"
+        },
+        {
+          "id": "wh_pos_14",
+          "episodeHash": "69716a85a3492b577d5cab5a",
+          "isDefect": true,
+          "kinScore": 0.9509,
+          "vlmScore": 0.1982,
+          "fusedScore": 0.9606,
+          "note": "Swapped 'left hand' on right-dominant span (L=0.03m, R=0.31m; SigLIP Δ=+0.0041)"
+        },
+        {
+          "id": "wh_neg_14",
+          "episodeHash": "69716a85a3492b577d5cab5a",
+          "isDefect": false,
+          "kinScore": 0.0491,
+          "vlmScore": 0.1676,
+          "fusedScore": 0.2085,
+          "note": "Grounded 'right hand' (L=0.03m, R=0.31m; SigLIP Δ=-0.0041)"
+        },
+        {
+          "id": "wh_pos_15",
+          "episodeHash": "696dd1fd73a971419ff9fe01",
+          "isDefect": true,
+          "kinScore": 0.8384,
+          "vlmScore": 0.1722,
+          "fusedScore": 0.8662,
+          "note": "Swapped 'left hand' on right-dominant span (L=0.40m, R=0.98m; SigLIP Δ=-0.0028)"
+        },
+        {
+          "id": "wh_neg_15",
+          "episodeHash": "696dd1fd73a971419ff9fe01",
+          "isDefect": false,
+          "kinScore": 0.1616,
+          "vlmScore": 0.1931,
+          "fusedScore": 0.3235,
+          "note": "Grounded 'right hand' (L=0.40m, R=0.98m; SigLIP Δ=+0.0028)"
+        },
+        {
+          "id": "wh_pos_16",
+          "episodeHash": "696d9ebe92f396e3ef80848b",
+          "isDefect": true,
+          "kinScore": 0.9365,
+          "vlmScore": 0.1885,
+          "fusedScore": 0.9485,
+          "note": "Swapped 'left hand' on right-dominant span (L=0.10m, R=0.60m; SigLIP Δ=+0.0016)"
+        },
+        {
+          "id": "wh_neg_16",
+          "episodeHash": "696d9ebe92f396e3ef80848b",
+          "isDefect": false,
+          "kinScore": 0.0635,
+          "vlmScore": 0.1765,
+          "fusedScore": 0.2288,
+          "note": "Grounded 'right hand' (L=0.10m, R=0.60m; SigLIP Δ=-0.0016)"
+        },
+        {
+          "id": "wh_pos_17",
+          "episodeHash": "696b4ac628ab12fee3734eb3",
+          "isDefect": true,
+          "kinScore": 0.9389,
+          "vlmScore": 0.1628,
+          "fusedScore": 0.9488,
+          "note": "Swapped 'right hand' on left-dominant span (L=0.84m, R=0.14m; SigLIP Δ=-0.0055)"
+        },
+        {
+          "id": "wh_neg_17",
+          "episodeHash": "696b4ac628ab12fee3734eb3",
+          "isDefect": false,
+          "kinScore": 0.0611,
+          "vlmScore": 0.2038,
+          "fusedScore": 0.2524,
+          "note": "Grounded 'left hand' (L=0.84m, R=0.14m; SigLIP Δ=+0.0055)"
+        },
+        {
+          "id": "wh_pos_18",
+          "episodeHash": "696d9ebe92f396e3ef80848b",
+          "isDefect": true,
+          "kinScore": 0.942,
+          "vlmScore": 0.1885,
+          "fusedScore": 0.9529,
+          "note": "Swapped 'left hand' on right-dominant span (L=0.08m, R=0.54m; SigLIP Δ=+0.0016)"
+        },
+        {
+          "id": "wh_neg_18",
+          "episodeHash": "696d9ebe92f396e3ef80848b",
+          "isDefect": false,
+          "kinScore": 0.058,
+          "vlmScore": 0.1765,
+          "fusedScore": 0.2243,
+          "note": "Grounded 'right hand' (L=0.08m, R=0.54m; SigLIP Δ=-0.0016)"
+        },
+        {
+          "id": "wh_pos_19",
+          "episodeHash": "69b92dedfe5dea81e8054629",
+          "isDefect": true,
+          "kinScore": 0.9201,
+          "vlmScore": 0.1649,
+          "fusedScore": 0.9333,
+          "note": "Swapped 'left hand' on right-dominant span (L=0.52m, R=2.20m; SigLIP Δ=-0.0049)"
+        },
+        {
+          "id": "wh_neg_19",
+          "episodeHash": "69b92dedfe5dea81e8054629",
+          "isDefect": false,
+          "kinScore": 0.0799,
+          "vlmScore": 0.2014,
+          "fusedScore": 0.2652,
+          "note": "Grounded 'right hand' (L=0.52m, R=2.20m; SigLIP Δ=+0.0049)"
+        },
+        {
+          "id": "wh_pos_20",
+          "episodeHash": "696ce820c14d3f6041dd6aeb",
+          "isDefect": true,
+          "kinScore": 0.851,
+          "vlmScore": 0.1943,
+          "fusedScore": 0.88,
+          "note": "Swapped 'left hand' on right-dominant span (L=0.70m, R=1.82m; SigLIP Δ=+0.0031)"
+        },
+        {
+          "id": "wh_neg_20",
+          "episodeHash": "696ce820c14d3f6041dd6aeb",
+          "isDefect": false,
+          "kinScore": 0.149,
+          "vlmScore": 0.1711,
+          "fusedScore": 0.2946,
+          "note": "Grounded 'right hand' (L=0.70m, R=1.82m; SigLIP Δ=-0.0031)"
+        },
+        {
+          "id": "wh_pos_21",
+          "episodeHash": "69b238ec6ca89c92ccabbf85",
+          "isDefect": true,
+          "kinScore": 0.8637,
+          "vlmScore": 0.1704,
+          "fusedScore": 0.8869,
+          "note": "Swapped 'left hand' on right-dominant span (L=0.23m, R=0.67m; SigLIP Δ=-0.0033)"
+        },
+        {
+          "id": "wh_neg_21",
+          "episodeHash": "69b238ec6ca89c92ccabbf85",
+          "isDefect": false,
+          "kinScore": 0.1363,
+          "vlmScore": 0.1951,
+          "fusedScore": 0.3048,
+          "note": "Grounded 'right hand' (L=0.23m, R=0.67m; SigLIP Δ=+0.0033)"
+        },
+        {
+          "id": "wh_pos_22",
+          "episodeHash": "696bd7fbfadd8a32efe9a17a",
+          "isDefect": true,
+          "kinScore": 0.8939,
+          "vlmScore": 0.1947,
+          "fusedScore": 0.9146,
+          "note": "Swapped 'right hand' on left-dominant span (L=0.48m, R=0.13m; SigLIP Δ=+0.0032)"
+        },
+        {
+          "id": "wh_neg_22",
+          "episodeHash": "696bd7fbfadd8a32efe9a17a",
+          "isDefect": false,
+          "kinScore": 0.1061,
+          "vlmScore": 0.1708,
+          "fusedScore": 0.2588,
+          "note": "Grounded 'left hand' (L=0.48m, R=0.13m; SigLIP Δ=-0.0032)"
+        },
+        {
+          "id": "wh_pos_23",
+          "episodeHash": "69716a85a3492b577d5cab5a",
+          "isDefect": true,
+          "kinScore": 0.8309,
+          "vlmScore": 0.1982,
+          "fusedScore": 0.8644,
+          "note": "Swapped 'right hand' on left-dominant span (L=0.28m, R=0.11m; SigLIP Δ=+0.0041)"
+        },
+        {
+          "id": "wh_neg_23",
+          "episodeHash": "69716a85a3492b577d5cab5a",
+          "isDefect": false,
+          "kinScore": 0.1691,
+          "vlmScore": 0.1676,
+          "fusedScore": 0.3084,
+          "note": "Grounded 'left hand' (L=0.28m, R=0.11m; SigLIP Δ=-0.0041)"
+        },
+        {
+          "id": "wh_pos_24",
+          "episodeHash": "6970d5a430f9865ce9ff1a8d",
+          "isDefect": true,
+          "kinScore": 0.8086,
+          "vlmScore": 0.1726,
+          "fusedScore": 0.8416,
+          "note": "Swapped 'left hand' on right-dominant span (L=7.13m, R=15.18m; SigLIP Δ=-0.0027)"
+        },
+        {
+          "id": "wh_neg_24",
+          "episodeHash": "6970d5a430f9865ce9ff1a8d",
+          "isDefect": false,
+          "kinScore": 0.1914,
+          "vlmScore": 0.1927,
+          "fusedScore": 0.3472,
+          "note": "Grounded 'right hand' (L=7.13m, R=15.18m; SigLIP Δ=+0.0027)"
+        },
+        {
+          "id": "wh_pos_25",
+          "episodeHash": "696baeb879188f9419302990",
+          "isDefect": true,
+          "kinScore": 0.847,
+          "vlmScore": 0.1923,
+          "fusedScore": 0.8764,
+          "note": "Swapped 'left hand' on right-dominant span (L=0.98m, R=2.47m; SigLIP Δ=+0.0026)"
+        },
+        {
+          "id": "wh_neg_25",
+          "episodeHash": "696baeb879188f9419302990",
+          "isDefect": false,
+          "kinScore": 0.153,
+          "vlmScore": 0.1729,
+          "fusedScore": 0.2994,
+          "note": "Grounded 'right hand' (L=0.98m, R=2.47m; SigLIP Δ=-0.0026)"
+        },
+        {
+          "id": "wh_pos_26",
+          "episodeHash": "693a31efb74aa07c3c24e56a",
+          "isDefect": true,
+          "kinScore": 0.7985,
+          "vlmScore": 0.2026,
+          "fusedScore": 0.8393,
+          "note": "Swapped 'left hand' on right-dominant span (L=0.20m, R=0.44m; SigLIP Δ=+0.0052)"
+        },
+        {
+          "id": "wh_neg_26",
+          "episodeHash": "693a31efb74aa07c3c24e56a",
+          "isDefect": false,
+          "kinScore": 0.2015,
+          "vlmScore": 0.1638,
+          "fusedScore": 0.3323,
+          "note": "Grounded 'right hand' (L=0.20m, R=0.44m; SigLIP Δ=-0.0052)"
+        },
+        {
+          "id": "wh_pos_27",
+          "episodeHash": "696d9ebe92f396e3ef80848b",
+          "isDefect": true,
+          "kinScore": 0.9671,
+          "vlmScore": 0.1813,
+          "fusedScore": 0.9731,
+          "note": "Swapped 'right hand' on left-dominant span (L=0.73m, R=0.04m; SigLIP Δ=-0.0003)"
+        },
+        {
+          "id": "wh_neg_27",
+          "episodeHash": "696d9ebe92f396e3ef80848b",
+          "isDefect": false,
+          "kinScore": 0.0329,
+          "vlmScore": 0.1835,
+          "fusedScore": 0.2104,
+          "note": "Grounded 'left hand' (L=0.73m, R=0.04m; SigLIP Δ=+0.0003)"
+        },
+        {
+          "id": "wh_pos_28",
+          "episodeHash": "696d9ebe92f396e3ef80848b",
+          "isDefect": true,
+          "kinScore": 0.949,
+          "vlmScore": 0.1877,
+          "fusedScore": 0.9586,
+          "note": "Swapped 'left hand' on right-dominant span (L=0.05m, R=0.42m; SigLIP Δ=+0.0014)"
+        },
+        {
+          "id": "wh_neg_28",
+          "episodeHash": "696d9ebe92f396e3ef80848b",
+          "isDefect": false,
+          "kinScore": 0.051,
+          "vlmScore": 0.1773,
+          "fusedScore": 0.2193,
+          "note": "Grounded 'right hand' (L=0.05m, R=0.42m; SigLIP Δ=-0.0014)"
+        },
+        {
+          "id": "wh_pos_29",
+          "episodeHash": "696ce820c14d3f6041dd6aeb",
+          "isDefect": true,
+          "kinScore": 0.8753,
+          "vlmScore": 0.1847,
+          "fusedScore": 0.8983,
+          "note": "Swapped 'left hand' on right-dominant span (L=0.75m, R=2.21m; SigLIP Δ=+0.0006)"
+        },
+        {
+          "id": "wh_neg_29",
+          "episodeHash": "696ce820c14d3f6041dd6aeb",
+          "isDefect": false,
+          "kinScore": 0.1247,
+          "vlmScore": 0.1802,
+          "fusedScore": 0.2824,
+          "note": "Grounded 'right hand' (L=0.75m, R=2.21m; SigLIP Δ=-0.0006)"
+        },
+        {
+          "id": "wh_pos_30",
+          "episodeHash": "696d9ebe92f396e3ef80848b",
+          "isDefect": true,
+          "kinScore": 0.9421,
+          "vlmScore": 0.1858,
+          "fusedScore": 0.9529,
+          "note": "Swapped 'right hand' on left-dominant span (L=0.73m, R=0.11m; SigLIP Δ=+0.0009)"
+        },
+        {
+          "id": "wh_neg_30",
+          "episodeHash": "696d9ebe92f396e3ef80848b",
+          "isDefect": false,
+          "kinScore": 0.0579,
+          "vlmScore": 0.1791,
+          "fusedScore": 0.2266,
+          "note": "Grounded 'left hand' (L=0.73m, R=0.11m; SigLIP Δ=-0.0009)"
+        },
+        {
+          "id": "wh_pos_31",
+          "episodeHash": "696dd1fd73a971419ff9fe01",
+          "isDefect": true,
+          "kinScore": 0.8457,
+          "vlmScore": 0.1662,
+          "fusedScore": 0.8713,
+          "note": "Swapped 'left hand' on right-dominant span (L=0.27m, R=0.70m; SigLIP Δ=-0.0045)"
+        },
+        {
+          "id": "wh_neg_31",
+          "episodeHash": "696dd1fd73a971419ff9fe01",
+          "isDefect": false,
+          "kinScore": 0.1543,
+          "vlmScore": 0.1998,
+          "fusedScore": 0.3233,
+          "note": "Grounded 'right hand' (L=0.27m, R=0.70m; SigLIP Δ=+0.0045)"
+        }
+      ]
+    },
+    {
+      "defectId": "boundary_shift",
+      "label": "Mid-Swing Boundary Shift",
+      "taxonomy": "temporal_boundary",
+      "nPositives": 35,
+      "nNegatives": 35,
+      "kinematicsAuroc": 1.0,
+      "vlmAuroc": 0.4535,
+      "fusedAuroc": 1.0,
+      "kinematicsRecallAt5Fpr": 1.0,
+      "vlmRecallAt5Fpr": 0.0286,
+      "fusedRecallAt5Fpr": 1.0,
+      "whyModalitiesComplement": "3D camera-frame velocity percentiles catch ballistic peak cuts directly; static image-text similarity changes slowly across 0.5–1.5 s transitions.",
+      "samples": [
+        {
+          "id": "bs_pos_00",
+          "episodeHash": "69b5336c9e5d189b4aae8437",
+          "isDefect": true,
+          "kinScore": 0.894,
+          "vlmScore": 0.1951,
+          "fusedScore": 0.9147,
+          "note": "Real high-vel cut f=1704: v=0.41m/s (87% pct, SigLIP Δ=-0.006)"
+        },
+        {
+          "id": "bs_pos_01",
+          "episodeHash": "696b4ac628ab12fee3734eb3",
+          "isDefect": true,
+          "kinScore": 0.9026,
+          "vlmScore": 0.1675,
+          "fusedScore": 0.9189,
+          "note": "Real high-vel cut f=597: v=0.51m/s (82% pct, SigLIP Δ=+0.007)"
+        },
+        {
+          "id": "bs_pos_02",
+          "episodeHash": "69b1cd73c624fdc604dfeefb",
+          "isDefect": true,
+          "kinScore": 0.8894,
+          "vlmScore": 0.1837,
+          "fusedScore": 0.9097,
+          "note": "Real high-vel cut f=48: v=0.50m/s (80% pct, SigLIP Δ=-0.001)"
+        },
+        {
+          "id": "bs_pos_03",
+          "episodeHash": "69b1c3cf47ea4996a92d68d9",
+          "isDefect": true,
+          "kinScore": 0.8961,
+          "vlmScore": 0.1875,
+          "fusedScore": 0.9156,
+          "note": "Real high-vel cut f=1250: v=0.49m/s (82% pct, SigLIP Δ=-0.002)"
+        },
+        {
+          "id": "bs_pos_04",
+          "episodeHash": "6972c57bf759c9e8c92a617d",
+          "isDefect": true,
+          "kinScore": 0.908,
+          "vlmScore": 0.1988,
+          "fusedScore": 0.9263,
+          "note": "Real high-vel cut f=732: v=0.35m/s (95% pct, SigLIP Δ=-0.008)"
+        },
+        {
+          "id": "bs_pos_05",
+          "episodeHash": "69b4ebb6e51948e7b02d9f3f",
+          "isDefect": true,
+          "kinScore": 0.8576,
+          "vlmScore": 0.1613,
+          "fusedScore": 0.8806,
+          "note": "Real high-vel cut f=597: v=0.27m/s (89% pct, SigLIP Δ=+0.011)"
+        },
+        {
+          "id": "bs_pos_06",
+          "episodeHash": "69b53f2d9605a9793b6b9360",
+          "isDefect": true,
+          "kinScore": 0.8015,
+          "vlmScore": 0.1528,
+          "fusedScore": 0.8318,
+          "note": "Real high-vel cut f=2190: v=0.25m/s (81% pct, SigLIP Δ=+0.015)"
+        },
+        {
+          "id": "bs_pos_07",
+          "episodeHash": "696e88c5f30588a493c07e62",
+          "isDefect": true,
+          "kinScore": 0.908,
+          "vlmScore": 0.1738,
+          "fusedScore": 0.924,
+          "note": "Real high-vel cut f=945: v=0.40m/s (91% pct, SigLIP Δ=+0.004)"
+        },
+        {
+          "id": "bs_pos_08",
+          "episodeHash": "69b92dedfe5dea81e8054629",
+          "isDefect": true,
+          "kinScore": 0.9533,
+          "vlmScore": 0.1422,
+          "fusedScore": 0.9599,
+          "note": "Real high-vel cut f=390: v=0.77m/s (82% pct, SigLIP Δ=+0.021)"
+        },
+        {
+          "id": "bs_pos_09",
+          "episodeHash": "696dd1fd73a971419ff9fe01",
+          "isDefect": true,
+          "kinScore": 0.9168,
+          "vlmScore": 0.1886,
+          "fusedScore": 0.9325,
+          "note": "Real high-vel cut f=1284: v=0.35m/s (97% pct, SigLIP Δ=-0.003)"
+        },
+        {
+          "id": "bs_pos_10",
+          "episodeHash": "696d9ebe92f396e3ef80848b",
+          "isDefect": true,
+          "kinScore": 0.9335,
+          "vlmScore": 0.1877,
+          "fusedScore": 0.946,
+          "note": "Real high-vel cut f=2370: v=0.60m/s (86% pct, SigLIP Δ=-0.003)"
+        },
+        {
+          "id": "bs_pos_11",
+          "episodeHash": "69b92dedfe5dea81e8054629",
+          "isDefect": true,
+          "kinScore": 0.9886,
+          "vlmScore": 0.1535,
+          "fusedScore": 0.9903,
+          "note": "Real high-vel cut f=1680: v=1.02m/s (98% pct, SigLIP Δ=+0.015)"
+        },
+        {
+          "id": "bs_pos_12",
+          "episodeHash": "69b92dedfe5dea81e8054629",
+          "isDefect": true,
+          "kinScore": 0.9502,
+          "vlmScore": 0.1628,
+          "fusedScore": 0.9583,
+          "note": "Real high-vel cut f=1740: v=0.62m/s (91% pct, SigLIP Δ=+0.010)"
+        },
+        {
+          "id": "bs_pos_13",
+          "episodeHash": "69b92dedfe5dea81e8054629",
+          "isDefect": true,
+          "kinScore": 0.8999,
+          "vlmScore": 0.1651,
+          "fusedScore": 0.9164,
+          "note": "Real high-vel cut f=2613: v=0.45m/s (86% pct, SigLIP Δ=+0.009)"
+        },
+        {
+          "id": "bs_pos_14",
+          "episodeHash": "696b4ac628ab12fee3734eb3",
+          "isDefect": true,
+          "kinScore": 0.8881,
+          "vlmScore": 0.1742,
+          "fusedScore": 0.9076,
+          "note": "Real high-vel cut f=240: v=0.33m/s (91% pct, SigLIP Δ=+0.004)"
+        },
+        {
+          "id": "bs_pos_15",
+          "episodeHash": "696d9e60cdaff5670111cd9f",
+          "isDefect": true,
+          "kinScore": 0.9183,
+          "vlmScore": 0.192,
+          "fusedScore": 0.934,
+          "note": "Real high-vel cut f=2490: v=0.48m/s (89% pct, SigLIP Δ=-0.004)"
+        },
+        {
+          "id": "bs_pos_16",
+          "episodeHash": "69b238ec6ca89c92ccabbf85",
+          "isDefect": true,
+          "kinScore": 0.8355,
+          "vlmScore": 0.1694,
+          "fusedScore": 0.8634,
+          "note": "Real high-vel cut f=830: v=0.28m/s (85% pct, SigLIP Δ=+0.006)"
+        },
+        {
+          "id": "bs_pos_17",
+          "episodeHash": "696ce57da199224e8d662386",
+          "isDefect": true,
+          "kinScore": 0.9782,
+          "vlmScore": 0.1617,
+          "fusedScore": 0.9817,
+          "note": "Real high-vel cut f=1386: v=0.87m/s (93% pct, SigLIP Δ=+0.010)"
+        },
+        {
+          "id": "bs_pos_18",
+          "episodeHash": "696ce820c14d3f6041dd6aeb",
+          "isDefect": true,
+          "kinScore": 0.8178,
+          "vlmScore": 0.1833,
+          "fusedScore": 0.8512,
+          "note": "Real high-vel cut f=347: v=0.25m/s (84% pct, SigLIP Δ=-0.000)"
+        },
+        {
+          "id": "bs_pos_19",
+          "episodeHash": "69b5336c9e5d189b4aae8437",
+          "isDefect": true,
+          "kinScore": 0.9359,
+          "vlmScore": 0.1572,
+          "fusedScore": 0.946,
+          "note": "Real high-vel cut f=838: v=0.48m/s (95% pct, SigLIP Δ=+0.013)"
+        },
+        {
+          "id": "bs_pos_20",
+          "episodeHash": "69716a85a3492b577d5cab5a",
+          "isDefect": true,
+          "kinScore": 0.8975,
+          "vlmScore": 0.1948,
+          "fusedScore": 0.9175,
+          "note": "Real high-vel cut f=1590: v=0.49m/s (82% pct, SigLIP Δ=-0.006)"
+        },
+        {
+          "id": "bs_pos_21",
+          "episodeHash": "696d980fd1d395fa4960af68",
+          "isDefect": true,
+          "kinScore": 0.8271,
+          "vlmScore": 0.1858,
+          "fusedScore": 0.8592,
+          "note": "Real high-vel cut f=1659: v=0.26m/s (85% pct, SigLIP Δ=-0.002)"
+        },
+        {
+          "id": "bs_pos_22",
+          "episodeHash": "696ac826ba086f973109c984",
+          "isDefect": true,
+          "kinScore": 0.895,
+          "vlmScore": 0.224,
+          "fusedScore": 0.9185,
+          "note": "Real high-vel cut f=1640: v=0.27m/s (97% pct, SigLIP Δ=-0.018)"
+        },
+        {
+          "id": "bs_pos_23",
+          "episodeHash": "696ac826ba086f973109c984",
+          "isDefect": true,
+          "kinScore": 0.9651,
+          "vlmScore": 0.1783,
+          "fusedScore": 0.9713,
+          "note": "Real high-vel cut f=1800: v=0.64m/s (98% pct, SigLIP Δ=+0.002)"
+        },
+        {
+          "id": "bs_pos_24",
+          "episodeHash": "696b4ac628ab12fee3734eb3",
+          "isDefect": true,
+          "kinScore": 0.8244,
+          "vlmScore": 0.1927,
+          "fusedScore": 0.8582,
+          "note": "Real high-vel cut f=2664: v=0.37m/s (77% pct, SigLIP Δ=-0.005)"
+        },
+        {
+          "id": "bs_pos_25",
+          "episodeHash": "696ac826ba086f973109c984",
+          "isDefect": true,
+          "kinScore": 0.8984,
+          "vlmScore": 0.1634,
+          "fusedScore": 0.915,
+          "note": "Real high-vel cut f=1952: v=0.51m/s (81% pct, SigLIP Δ=+0.009)"
+        },
+        {
+          "id": "bs_pos_26",
+          "episodeHash": "696b9ee22efe1549985cf854",
+          "isDefect": true,
+          "kinScore": 0.9057,
+          "vlmScore": 0.1858,
+          "fusedScore": 0.9232,
+          "note": "Real high-vel cut f=1482: v=0.47m/s (86% pct, SigLIP Δ=-0.002)"
+        },
+        {
+          "id": "bs_pos_27",
+          "episodeHash": "696baeb879188f9419302990",
+          "isDefect": true,
+          "kinScore": 0.9236,
+          "vlmScore": 0.1789,
+          "fusedScore": 0.9373,
+          "note": "Real high-vel cut f=450: v=0.40m/s (96% pct, SigLIP Δ=+0.002)"
+        },
+        {
+          "id": "bs_pos_28",
+          "episodeHash": "696baeb879188f9419302990",
+          "isDefect": true,
+          "kinScore": 0.8575,
+          "vlmScore": 0.1909,
+          "fusedScore": 0.8847,
+          "note": "Real high-vel cut f=1401: v=0.35m/s (84% pct, SigLIP Δ=-0.004)"
+        },
+        {
+          "id": "bs_pos_29",
+          "episodeHash": "696bc9032c7243cd72c85139",
+          "isDefect": true,
+          "kinScore": 0.9335,
+          "vlmScore": 0.1869,
+          "fusedScore": 0.9459,
+          "note": "Real high-vel cut f=230: v=0.43m/s (97% pct, SigLIP Δ=-0.002)"
+        },
+        {
+          "id": "bs_pos_30",
+          "episodeHash": "69b92dedfe5dea81e8054629",
+          "isDefect": true,
+          "kinScore": 0.8766,
+          "vlmScore": 0.1808,
+          "fusedScore": 0.8989,
+          "note": "Real high-vel cut f=522: v=0.41m/s (84% pct, SigLIP Δ=+0.001)"
+        },
+        {
+          "id": "bs_pos_31",
+          "episodeHash": "69b92dedfe5dea81e8054629",
+          "isDefect": true,
+          "kinScore": 0.9173,
+          "vlmScore": 0.1808,
+          "fusedScore": 0.9323,
+          "note": "Real high-vel cut f=465: v=0.49m/s (88% pct, SigLIP Δ=+0.001)"
+        },
+        {
+          "id": "bs_pos_32",
+          "episodeHash": "696ce820c14d3f6041dd6aeb",
+          "isDefect": true,
+          "kinScore": 0.8593,
+          "vlmScore": 0.1808,
+          "fusedScore": 0.8847,
+          "note": "Real high-vel cut f=2934: v=0.34m/s (85% pct, SigLIP Δ=+0.001)"
+        },
+        {
+          "id": "bs_pos_33",
+          "episodeHash": "69b92dedfe5dea81e8054629",
+          "isDefect": true,
+          "kinScore": 0.9642,
+          "vlmScore": 0.1808,
+          "fusedScore": 0.9707,
+          "note": "Real high-vel cut f=1203: v=0.73m/s (91% pct, SigLIP Δ=+0.001)"
+        },
+        {
+          "id": "bs_pos_34",
+          "episodeHash": "69b68aac80012debc6d9729f",
+          "isDefect": true,
+          "kinScore": 0.8701,
+          "vlmScore": 0.1808,
+          "fusedScore": 0.8936,
+          "note": "Real high-vel cut f=1050: v=0.44m/s (80% pct, SigLIP Δ=+0.001)"
+        },
+        {
+          "id": "bs_neg_00",
+          "episodeHash": "696e88c5f30588a493c07e62",
+          "isDefect": false,
+          "kinScore": 0.3049,
+          "vlmScore": 0.1771,
+          "fusedScore": 0.428,
+          "note": "Real velocity trough f=879: v=0.04m/s (46% pct, SigLIP Δ=+0.003)"
+        },
+        {
+          "id": "bs_neg_01",
+          "episodeHash": "696dd1fd73a971419ff9fe01",
+          "isDefect": false,
+          "kinScore": 0.1045,
+          "vlmScore": 0.1824,
+          "fusedScore": 0.2678,
+          "note": "Real velocity trough f=1341: v=0.06m/s (15% pct, SigLIP Δ=+0.000)"
+        },
+        {
+          "id": "bs_neg_02",
+          "episodeHash": "69b5336c9e5d189b4aae8437",
+          "isDefect": false,
+          "kinScore": 0.1283,
+          "vlmScore": 0.1644,
+          "fusedScore": 0.2716,
+          "note": "Real velocity trough f=673: v=0.17m/s (13% pct, SigLIP Δ=+0.009)"
+        },
+        {
+          "id": "bs_neg_03",
+          "episodeHash": "696d980fd1d395fa4960af68",
+          "isDefect": false,
+          "kinScore": 0.1086,
+          "vlmScore": 0.1871,
+          "fusedScore": 0.2754,
+          "note": "Real velocity trough f=1548: v=0.02m/s (19% pct, SigLIP Δ=-0.002)"
+        },
+        {
+          "id": "bs_neg_04",
+          "episodeHash": "696d980fd1d395fa4960af68",
+          "isDefect": false,
+          "kinScore": 0.1695,
+          "vlmScore": 0.2058,
+          "fusedScore": 0.3404,
+          "note": "Real velocity trough f=540: v=0.13m/s (23% pct, SigLIP Δ=-0.011)"
+        },
+        {
+          "id": "bs_neg_05",
+          "episodeHash": "69b92dedfe5dea81e8054629",
+          "isDefect": false,
+          "kinScore": 0.1249,
+          "vlmScore": 0.1405,
+          "fusedScore": 0.2479,
+          "note": "Real velocity trough f=270: v=0.21m/s (10% pct, SigLIP Δ=+0.022)"
+        },
+        {
+          "id": "bs_neg_06",
+          "episodeHash": "69b5685bc4d1de4eaf0d3035",
+          "isDefect": false,
+          "kinScore": 0.1054,
+          "vlmScore": 0.1785,
+          "fusedScore": 0.2651,
+          "note": "Real velocity trough f=2415: v=0.04m/s (16% pct, SigLIP Δ=+0.002)"
+        },
+        {
+          "id": "bs_neg_07",
+          "episodeHash": "69b5685bc4d1de4eaf0d3035",
+          "isDefect": false,
+          "kinScore": 0.061,
+          "vlmScore": 0.1816,
+          "fusedScore": 0.2315,
+          "note": "Real velocity trough f=2250: v=0.01m/s (5% pct, SigLIP Δ=+0.000)"
+        },
+        {
+          "id": "bs_neg_08",
+          "episodeHash": "69b53f2d9605a9793b6b9360",
+          "isDefect": false,
+          "kinScore": 0.1668,
+          "vlmScore": 0.1909,
+          "fusedScore": 0.3259,
+          "note": "Real velocity trough f=390: v=0.16m/s (21% pct, SigLIP Δ=-0.004)"
+        },
+        {
+          "id": "bs_neg_09",
+          "episodeHash": "69b51ff8f83765e0c840d35f",
+          "isDefect": false,
+          "kinScore": 0.1078,
+          "vlmScore": 0.1506,
+          "fusedScore": 0.2422,
+          "note": "Real velocity trough f=1224: v=0.07m/s (15% pct, SigLIP Δ=+0.016)"
+        },
+        {
+          "id": "bs_neg_10",
+          "episodeHash": "69b4ea917bc9e8b3eac05d8b",
+          "isDefect": false,
+          "kinScore": 0.1207,
+          "vlmScore": 0.1514,
+          "fusedScore": 0.2538,
+          "note": "Real velocity trough f=420: v=0.16m/s (12% pct, SigLIP Δ=+0.016)"
+        },
+        {
+          "id": "bs_neg_11",
+          "episodeHash": "69b4bee26e1591125967e8aa",
+          "isDefect": false,
+          "kinScore": 0.3337,
+          "vlmScore": 0.1762,
+          "fusedScore": 0.4511,
+          "note": "Real velocity trough f=741: v=0.05m/s (48% pct, SigLIP Δ=+0.003)"
+        },
+        {
+          "id": "bs_neg_12",
+          "episodeHash": "69b3430d911a770c69a48f3b",
+          "isDefect": false,
+          "kinScore": 0.0875,
+          "vlmScore": 0.2201,
+          "fusedScore": 0.2883,
+          "note": "Real velocity trough f=879: v=0.06m/s (11% pct, SigLIP Δ=-0.017)"
+        },
+        {
+          "id": "bs_neg_13",
+          "episodeHash": "69b1cd73c624fdc604dfeefb",
+          "isDefect": false,
+          "kinScore": 0.1481,
+          "vlmScore": 0.1881,
+          "fusedScore": 0.3083,
+          "note": "Real velocity trough f=1380: v=0.06m/s (24% pct, SigLIP Δ=-0.003)"
+        },
+        {
+          "id": "bs_neg_14",
+          "episodeHash": "696e88c5f30588a493c07e62",
+          "isDefect": false,
+          "kinScore": 0.1123,
+          "vlmScore": 0.1914,
+          "fusedScore": 0.2822,
+          "note": "Real velocity trough f=2900: v=0.10m/s (14% pct, SigLIP Δ=-0.004)"
+        },
+        {
+          "id": "bs_neg_15",
+          "episodeHash": "69b5336c9e5d189b4aae8437",
+          "isDefect": false,
+          "kinScore": 0.1084,
+          "vlmScore": 0.1922,
+          "fusedScore": 0.2798,
+          "note": "Real velocity trough f=2187: v=0.07m/s (15% pct, SigLIP Δ=-0.005)"
+        },
+        {
+          "id": "bs_neg_16",
+          "episodeHash": "696ce57da199224e8d662386",
+          "isDefect": false,
+          "kinScore": 0.1247,
+          "vlmScore": 0.1946,
+          "fusedScore": 0.295,
+          "note": "Real velocity trough f=351: v=0.19m/s (11% pct, SigLIP Δ=-0.006)"
+        },
+        {
+          "id": "bs_neg_17",
+          "episodeHash": "696baeb879188f9419302990",
+          "isDefect": false,
+          "kinScore": 0.0894,
+          "vlmScore": 0.1797,
+          "fusedScore": 0.253,
+          "note": "Real velocity trough f=657: v=0.05m/s (12% pct, SigLIP Δ=+0.001)"
+        },
+        {
+          "id": "bs_neg_18",
+          "episodeHash": "696bc9032c7243cd72c85139",
+          "isDefect": false,
+          "kinScore": 0.0637,
+          "vlmScore": 0.1718,
+          "fusedScore": 0.2246,
+          "note": "Real velocity trough f=1365: v=0.03m/s (5% pct, SigLIP Δ=+0.005)"
+        },
+        {
+          "id": "bs_neg_19",
+          "episodeHash": "696bc9032c7243cd72c85139",
+          "isDefect": false,
+          "kinScore": 0.2768,
+          "vlmScore": 0.1845,
+          "fusedScore": 0.4102,
+          "note": "Real velocity trough f=1656: v=0.04m/s (43% pct, SigLIP Δ=-0.001)"
+        },
+        {
+          "id": "bs_neg_20",
+          "episodeHash": "696bc9032c7243cd72c85139",
+          "isDefect": false,
+          "kinScore": 0.242,
+          "vlmScore": 0.1814,
+          "fusedScore": 0.3795,
+          "note": "Real velocity trough f=2964: v=0.05m/s (38% pct, SigLIP Δ=+0.001)"
+        },
+        {
+          "id": "bs_neg_21",
+          "episodeHash": "696d9e60cdaff5670111cd9f",
+          "isDefect": false,
+          "kinScore": 0.2709,
+          "vlmScore": 0.1901,
+          "fusedScore": 0.4095,
+          "note": "Real velocity trough f=414: v=0.03m/s (43% pct, SigLIP Δ=-0.004)"
+        },
+        {
+          "id": "bs_neg_22",
+          "episodeHash": "696ce57da199224e8d662386",
+          "isDefect": false,
+          "kinScore": 0.11,
+          "vlmScore": 0.2803,
+          "fusedScore": 0.3595,
+          "note": "Real velocity trough f=126: v=0.14m/s (11% pct, SigLIP Δ=-0.040)"
+        },
+        {
+          "id": "bs_neg_23",
+          "episodeHash": "696d9ebe92f396e3ef80848b",
+          "isDefect": false,
+          "kinScore": 0.0911,
+          "vlmScore": 0.1808,
+          "fusedScore": 0.2554,
+          "note": "Real velocity trough f=830: v=0.09m/s (10% pct, SigLIP Δ=+0.001)"
+        },
+        {
+          "id": "bs_neg_24",
+          "episodeHash": "693a31efb74aa07c3c24e56a",
+          "isDefect": false,
+          "kinScore": 0.137,
+          "vlmScore": 0.1808,
+          "fusedScore": 0.293,
+          "note": "Real velocity trough f=2295: v=0.13m/s (18% pct, SigLIP Δ=+0.001)"
+        },
+        {
+          "id": "bs_neg_25",
+          "episodeHash": "69716a85a3492b577d5cab5a",
+          "isDefect": false,
+          "kinScore": 0.1754,
+          "vlmScore": 0.1808,
+          "fusedScore": 0.3245,
+          "note": "Real velocity trough f=2502: v=0.03m/s (31% pct, SigLIP Δ=+0.001)"
+        },
+        {
+          "id": "bs_neg_26",
+          "episodeHash": "69716a85a3492b577d5cab5a",
+          "isDefect": false,
+          "kinScore": 0.2775,
+          "vlmScore": 0.1808,
+          "fusedScore": 0.4081,
+          "note": "Real velocity trough f=2070: v=0.04m/s (43% pct, SigLIP Δ=+0.001)"
+        },
+        {
+          "id": "bs_neg_27",
+          "episodeHash": "696ce820c14d3f6041dd6aeb",
+          "isDefect": false,
+          "kinScore": 0.1264,
+          "vlmScore": 0.1808,
+          "fusedScore": 0.2843,
+          "note": "Real velocity trough f=2055: v=0.05m/s (21% pct, SigLIP Δ=+0.001)"
+        },
+        {
+          "id": "bs_neg_28",
+          "episodeHash": "696be4428318b8ceb8224a93",
+          "isDefect": false,
+          "kinScore": 0.5529,
+          "vlmScore": 0.1808,
+          "fusedScore": 0.6337,
+          "note": "Real velocity trough f=1546: v=0.02m/s (70% pct, SigLIP Δ=+0.001)"
+        },
+        {
+          "id": "bs_neg_29",
+          "episodeHash": "69b92dedfe5dea81e8054629",
+          "isDefect": false,
+          "kinScore": 0.0887,
+          "vlmScore": 0.1808,
+          "fusedScore": 0.2535,
+          "note": "Real velocity trough f=1869: v=0.16m/s (4% pct, SigLIP Δ=+0.001)"
+        },
+        {
+          "id": "bs_neg_30",
+          "episodeHash": "69b68aac80012debc6d9729f",
+          "isDefect": false,
+          "kinScore": 0.1618,
+          "vlmScore": 0.1808,
+          "fusedScore": 0.3133,
+          "note": "Real velocity trough f=105: v=0.13m/s (22% pct, SigLIP Δ=+0.001)"
+        },
+        {
+          "id": "bs_neg_31",
+          "episodeHash": "696bc9032c7243cd72c85139",
+          "isDefect": false,
+          "kinScore": 0.1905,
+          "vlmScore": 0.1808,
+          "fusedScore": 0.3369,
+          "note": "Real velocity trough f=2220: v=0.03m/s (33% pct, SigLIP Δ=+0.001)"
+        },
+        {
+          "id": "bs_neg_32",
+          "episodeHash": "696ce57da199224e8d662386",
+          "isDefect": false,
+          "kinScore": 0.1499,
+          "vlmScore": 0.1808,
+          "fusedScore": 0.3036,
+          "note": "Real velocity trough f=1965: v=0.18m/s (16% pct, SigLIP Δ=+0.001)"
+        },
+        {
+          "id": "bs_neg_33",
+          "episodeHash": "696d9ebe92f396e3ef80848b",
+          "isDefect": false,
+          "kinScore": 0.1642,
+          "vlmScore": 0.1808,
+          "fusedScore": 0.3153,
+          "note": "Real velocity trough f=870: v=0.13m/s (22% pct, SigLIP Δ=+0.001)"
+        },
+        {
+          "id": "bs_neg_34",
+          "episodeHash": "69b3a749569b0c38527bbf00",
+          "isDefect": false,
+          "kinScore": 0.0864,
+          "vlmScore": 0.1808,
+          "fusedScore": 0.2516,
+          "note": "Real velocity trough f=1059: v=0.05m/s (11% pct, SigLIP Δ=+0.001)"
+        }
+      ]
+    },
+    {
+      "defectId": "wrong_object",
+      "label": "Wrong Object / Hallucinated Noun",
+      "taxonomy": "silent_substitution",
+      "nPositives": 38,
+      "nNegatives": 38,
+      "kinematicsAuroc": 0.5,
+      "vlmAuroc": 0.9654,
+      "fusedAuroc": 0.9654,
+      "kinematicsRecallAt5Fpr": 0.0263,
+      "vlmRecallAt5Fpr": 0.6579,
+      "fusedRecallAt5Fpr": 0.6579,
+      "whyModalitiesComplement": "Kinematics is 100% blind to object identity (0.50 AUROC on fondant vs. clay or pliers vs. tweezers); real SigLIP visual grounding catches it cleanly.",
+      "samples": [
+        {
+          "id": "wo_pos_00",
+          "episodeHash": "6922fdcf16564f58c9f031ed",
+          "isDefect": true,
+          "kinScore": 0.1001,
+          "vlmScore": 0.7159,
+          "fusedScore": 0.7443,
+          "note": "Swapped caption 'unscrew screw from power supply ca' (SigLIP=0.012 vs true=0.133)"
+        },
+        {
+          "id": "wo_neg_00",
+          "episodeHash": "6922fdcf16564f58c9f031ed",
+          "isDefect": false,
+          "kinScore": 0.1001,
+          "vlmScore": 0.0494,
+          "fusedScore": 0.1446,
+          "note": "Matched visual caption (SigLIP=0.133)"
+        },
+        {
+          "id": "wo_pos_01",
+          "episodeHash": "693a31efb74aa07c3c24e56a",
+          "isDefect": true,
+          "kinScore": 0.1057,
+          "vlmScore": 0.7672,
+          "fusedScore": 0.7918,
+          "note": "Swapped caption 'scrub shoe with brush' (SigLIP=0.004 vs true=0.089)"
+        },
+        {
+          "id": "wo_neg_01",
+          "episodeHash": "693a31efb74aa07c3c24e56a",
+          "isDefect": false,
+          "kinScore": 0.1057,
+          "vlmScore": 0.1779,
+          "fusedScore": 0.2648,
+          "note": "Matched visual caption (SigLIP=0.089)"
+        },
+        {
+          "id": "wo_pos_02",
+          "episodeHash": "696ac826ba086f973109c984",
+          "isDefect": true,
+          "kinScore": 0.1008,
+          "vlmScore": 0.5134,
+          "fusedScore": 0.5624,
+          "note": "Swapped caption 'sharpen knife on whetstone' (SigLIP=0.039 vs true=0.019)"
+        },
+        {
+          "id": "wo_neg_02",
+          "episodeHash": "696ac826ba086f973109c984",
+          "isDefect": false,
+          "kinScore": 0.1008,
+          "vlmScore": 0.6653,
+          "fusedScore": 0.699,
+          "note": "Matched visual caption (SigLIP=0.019)"
+        },
+        {
+          "id": "wo_pos_03",
+          "episodeHash": "696b9ee22efe1549985cf854",
+          "isDefect": true,
+          "kinScore": 0.0968,
+          "vlmScore": 0.6517,
+          "fusedScore": 0.6854,
+          "note": "Swapped caption 'pick up foam block, place on table' (SigLIP=0.021 vs true=0.108)"
+        },
+        {
+          "id": "wo_neg_03",
+          "episodeHash": "696b9ee22efe1549985cf854",
+          "isDefect": false,
+          "kinScore": 0.0968,
+          "vlmScore": 0.1039,
+          "fusedScore": 0.1906,
+          "note": "Matched visual caption (SigLIP=0.108)"
+        },
+        {
+          "id": "wo_pos_04",
+          "episodeHash": "696baeb879188f9419302990",
+          "isDefect": true,
+          "kinScore": 0.0997,
+          "vlmScore": 0.7106,
+          "fusedScore": 0.7395,
+          "note": "Swapped caption 'clean sink area with cloth' (SigLIP=0.013 vs true=0.034)"
+        },
+        {
+          "id": "wo_neg_04",
+          "episodeHash": "696baeb879188f9419302990",
+          "isDefect": false,
+          "kinScore": 0.0997,
+          "vlmScore": 0.5587,
+          "fusedScore": 0.6027,
+          "note": "Matched visual caption (SigLIP=0.034)"
+        },
+        {
+          "id": "wo_pos_05",
+          "episodeHash": "696bc9032c7243cd72c85139",
+          "isDefect": true,
+          "kinScore": 0.0957,
+          "vlmScore": 0.723,
+          "fusedScore": 0.7495,
+          "note": "Swapped caption 'pick up brush, brush the upper par' (SigLIP=0.011 vs true=0.116)"
+        },
+        {
+          "id": "wo_neg_05",
+          "episodeHash": "696bc9032c7243cd72c85139",
+          "isDefect": false,
+          "kinScore": 0.0957,
+          "vlmScore": 0.0829,
+          "fusedScore": 0.1707,
+          "note": "Matched visual caption (SigLIP=0.116)"
+        },
+        {
+          "id": "wo_pos_06",
+          "episodeHash": "696bd7fbfadd8a32efe9a17a",
+          "isDefect": true,
+          "kinScore": 0.0954,
+          "vlmScore": 0.7405,
+          "fusedScore": 0.7653,
+          "note": "Swapped caption 'pick up foam block, place on table' (SigLIP=0.008 vs true=0.079)"
+        },
+        {
+          "id": "wo_neg_06",
+          "episodeHash": "696bd7fbfadd8a32efe9a17a",
+          "isDefect": false,
+          "kinScore": 0.0954,
+          "vlmScore": 0.2291,
+          "fusedScore": 0.3026,
+          "note": "Matched visual caption (SigLIP=0.079)"
+        },
+        {
+          "id": "wo_pos_07",
+          "episodeHash": "696ce57da199224e8d662386",
+          "isDefect": true,
+          "kinScore": 0.1087,
+          "vlmScore": 0.8013,
+          "fusedScore": 0.8229,
+          "note": "Swapped caption 'pick up green dough from tray, adj' (SigLIP=-0.003 vs true=0.071)"
+        },
+        {
+          "id": "wo_neg_07",
+          "episodeHash": "696ce57da199224e8d662386",
+          "isDefect": false,
+          "kinScore": 0.1087,
+          "vlmScore": 0.2786,
+          "fusedScore": 0.357,
+          "note": "Matched visual caption (SigLIP=0.071)"
+        },
+        {
+          "id": "wo_pos_08",
+          "episodeHash": "696d9e60cdaff5670111cd9f",
+          "isDefect": true,
+          "kinScore": 0.0989,
+          "vlmScore": 0.597,
+          "fusedScore": 0.6369,
+          "note": "Swapped caption 'scrub shoe sole with wooden brush' (SigLIP=0.029 vs true=0.089)"
+        },
+        {
+          "id": "wo_neg_08",
+          "episodeHash": "696d9e60cdaff5670111cd9f",
+          "isDefect": false,
+          "kinScore": 0.0989,
+          "vlmScore": 0.1747,
+          "fusedScore": 0.2563,
+          "note": "Matched visual caption (SigLIP=0.089)"
+        },
+        {
+          "id": "wo_pos_09",
+          "episodeHash": "696d9ebe92f396e3ef80848b",
+          "isDefect": true,
+          "kinScore": 0.1097,
+          "vlmScore": 0.5846,
+          "fusedScore": 0.6302,
+          "note": "Swapped caption 'pick up foam block, place on table' (SigLIP=0.030 vs true=0.056)"
+        },
+        {
+          "id": "wo_neg_09",
+          "episodeHash": "696d9ebe92f396e3ef80848b",
+          "isDefect": false,
+          "kinScore": 0.1097,
+          "vlmScore": 0.3806,
+          "fusedScore": 0.4485,
+          "note": "Matched visual caption (SigLIP=0.056)"
+        },
+        {
+          "id": "wo_pos_10",
+          "episodeHash": "696dd1fd73a971419ff9fe01",
+          "isDefect": true,
+          "kinScore": 0.1008,
+          "vlmScore": 0.7661,
+          "fusedScore": 0.7897,
+          "note": "Swapped caption 'place green strips over red items ' (SigLIP=0.004 vs true=0.076)"
+        },
+        {
+          "id": "wo_neg_10",
+          "episodeHash": "696dd1fd73a971419ff9fe01",
+          "isDefect": false,
+          "kinScore": 0.1008,
+          "vlmScore": 0.2471,
+          "fusedScore": 0.323,
+          "note": "Matched visual caption (SigLIP=0.076)"
+        },
+        {
+          "id": "wo_pos_11",
+          "episodeHash": "696e88c5f30588a493c07e62",
+          "isDefect": true,
+          "kinScore": 0.0971,
+          "vlmScore": 0.7191,
+          "fusedScore": 0.7464,
+          "note": "Swapped caption 'scrub pan with sponge' (SigLIP=0.011 vs true=0.071)"
+        },
+        {
+          "id": "wo_neg_11",
+          "episodeHash": "696e88c5f30588a493c07e62",
+          "isDefect": false,
+          "kinScore": 0.0971,
+          "vlmScore": 0.2735,
+          "fusedScore": 0.344,
+          "note": "Matched visual caption (SigLIP=0.071)"
+        },
+        {
+          "id": "wo_pos_12",
+          "episodeHash": "6970d5a430f9865ce9ff1a8d",
+          "isDefect": true,
+          "kinScore": 0.1092,
+          "vlmScore": 0.5946,
+          "fusedScore": 0.6389,
+          "note": "Swapped caption 'fill small container with tan snac' (SigLIP=0.029 vs true=0.054)"
+        },
+        {
+          "id": "wo_neg_12",
+          "episodeHash": "6970d5a430f9865ce9ff1a8d",
+          "isDefect": false,
+          "kinScore": 0.1092,
+          "vlmScore": 0.3935,
+          "fusedScore": 0.4597,
+          "note": "Matched visual caption (SigLIP=0.054)"
+        },
+        {
+          "id": "wo_pos_13",
+          "episodeHash": "6972c57bf759c9e8c92a617d",
+          "isDefect": true,
+          "kinScore": 0.1006,
+          "vlmScore": 0.7866,
+          "fusedScore": 0.8081,
+          "note": "Swapped caption 'pick up brush, brush the upper par' (SigLIP=0.000 vs true=0.074)"
+        },
+        {
+          "id": "wo_neg_13",
+          "episodeHash": "6972c57bf759c9e8c92a617d",
+          "isDefect": false,
+          "kinScore": 0.1006,
+          "vlmScore": 0.2561,
+          "fusedScore": 0.3309,
+          "note": "Matched visual caption (SigLIP=0.074)"
+        },
+        {
+          "id": "wo_pos_14",
+          "episodeHash": "69b1c3cf47ea4996a92d68d9",
+          "isDefect": true,
+          "kinScore": 0.098,
+          "vlmScore": 0.8008,
+          "fusedScore": 0.8203,
+          "note": "Swapped caption 'clean sink area with cloth' (SigLIP=-0.003 vs true=0.083)"
+        },
+        {
+          "id": "wo_neg_14",
+          "episodeHash": "69b1c3cf47ea4996a92d68d9",
+          "isDefect": false,
+          "kinScore": 0.098,
+          "vlmScore": 0.2078,
+          "fusedScore": 0.2854,
+          "note": "Matched visual caption (SigLIP=0.083)"
+        },
+        {
+          "id": "wo_pos_15",
+          "episodeHash": "69b1cd73c624fdc604dfeefb",
+          "isDefect": true,
+          "kinScore": 0.11,
+          "vlmScore": 0.7146,
+          "fusedScore": 0.746,
+          "note": "Swapped caption 'sharpen knife on whetstone' (SigLIP=0.012 vs true=0.075)"
+        },
+        {
+          "id": "wo_neg_15",
+          "episodeHash": "69b1cd73c624fdc604dfeefb",
+          "isDefect": false,
+          "kinScore": 0.11,
+          "vlmScore": 0.2518,
+          "fusedScore": 0.3341,
+          "note": "Matched visual caption (SigLIP=0.075)"
+        },
+        {
+          "id": "wo_pos_16",
+          "episodeHash": "69b238ec6ca89c92ccabbf85",
+          "isDefect": true,
+          "kinScore": 0.097,
+          "vlmScore": 0.7491,
+          "fusedScore": 0.7734,
+          "note": "Swapped caption 'connect black wire connector to ci' (SigLIP=0.007 vs true=0.101)"
+        },
+        {
+          "id": "wo_neg_16",
+          "episodeHash": "69b238ec6ca89c92ccabbf85",
+          "isDefect": false,
+          "kinScore": 0.097,
+          "vlmScore": 0.1271,
+          "fusedScore": 0.2118,
+          "note": "Matched visual caption (SigLIP=0.101)"
+        },
+        {
+          "id": "wo_pos_17",
+          "episodeHash": "69b328cbd38ae68526d73b9b",
+          "isDefect": true,
+          "kinScore": 0.1026,
+          "vlmScore": 0.8717,
+          "fusedScore": 0.8849,
+          "note": "Swapped caption 'insert wire into tube' (SigLIP=-0.019 vs true=0.068)"
+        },
+        {
+          "id": "wo_neg_17",
+          "episodeHash": "69b328cbd38ae68526d73b9b",
+          "isDefect": false,
+          "kinScore": 0.1026,
+          "vlmScore": 0.297,
+          "fusedScore": 0.3691,
+          "note": "Matched visual caption (SigLIP=0.068)"
+        },
+        {
+          "id": "wo_pos_18",
+          "episodeHash": "69b329028fc5ad3ed9337670",
+          "isDefect": true,
+          "kinScore": 0.0938,
+          "vlmScore": 0.8837,
+          "fusedScore": 0.8946,
+          "note": "Swapped caption 'rotate cup' (SigLIP=-0.022 vs true=0.109)"
+        },
+        {
+          "id": "wo_neg_18",
+          "episodeHash": "69b329028fc5ad3ed9337670",
+          "isDefect": false,
+          "kinScore": 0.0938,
+          "vlmScore": 0.1016,
+          "fusedScore": 0.1859,
+          "note": "Matched visual caption (SigLIP=0.109)"
+        },
+        {
+          "id": "wo_pos_19",
+          "episodeHash": "69b3430d911a770c69a48f3b",
+          "isDefect": true,
+          "kinScore": 0.1016,
+          "vlmScore": 0.7274,
+          "fusedScore": 0.7551,
+          "note": "Swapped caption 'carve clay with scalpel' (SigLIP=0.010 vs true=0.112)"
+        },
+        {
+          "id": "wo_neg_19",
+          "episodeHash": "69b3430d911a770c69a48f3b",
+          "isDefect": false,
+          "kinScore": 0.1016,
+          "vlmScore": 0.0921,
+          "fusedScore": 0.1843,
+          "note": "Matched visual caption (SigLIP=0.112)"
+        },
+        {
+          "id": "wo_pos_20",
+          "episodeHash": "69b3a749569b0c38527bbf00",
+          "isDefect": true,
+          "kinScore": 0.0941,
+          "vlmScore": 0.8531,
+          "fusedScore": 0.8669,
+          "note": "Swapped caption 'fold black ribbon into multiple lo' (SigLIP=-0.014 vs true=0.051)"
+        },
+        {
+          "id": "wo_neg_20",
+          "episodeHash": "69b3a749569b0c38527bbf00",
+          "isDefect": false,
+          "kinScore": 0.0941,
+          "vlmScore": 0.4174,
+          "fusedScore": 0.4722,
+          "note": "Matched visual caption (SigLIP=0.051)"
+        },
+        {
+          "id": "wo_pos_21",
+          "episodeHash": "69b49385ba67778804afbd2a",
+          "isDefect": true,
+          "kinScore": 0.1027,
+          "vlmScore": 0.6107,
+          "fusedScore": 0.6507,
+          "note": "Swapped caption 'thread beads onto string' (SigLIP=0.027 vs true=0.071)"
+        },
+        {
+          "id": "wo_neg_21",
+          "episodeHash": "69b49385ba67778804afbd2a",
+          "isDefect": false,
+          "kinScore": 0.1027,
+          "vlmScore": 0.278,
+          "fusedScore": 0.3521,
+          "note": "Matched visual caption (SigLIP=0.071)"
+        },
+        {
+          "id": "wo_pos_22",
+          "episodeHash": "69b4a042e7e57ee3fa956c77",
+          "isDefect": true,
+          "kinScore": 0.1007,
+          "vlmScore": 0.6752,
+          "fusedScore": 0.7079,
+          "note": "Swapped caption 'place green strips over red items ' (SigLIP=0.018 vs true=0.121)"
+        },
+        {
+          "id": "wo_neg_22",
+          "episodeHash": "69b4a042e7e57ee3fa956c77",
+          "isDefect": false,
+          "kinScore": 0.1007,
+          "vlmScore": 0.0719,
+          "fusedScore": 0.1654,
+          "note": "Matched visual caption (SigLIP=0.121)"
+        },
+        {
+          "id": "wo_pos_23",
+          "episodeHash": "69b4adc6f0f8027b635c76f4",
+          "isDefect": true,
+          "kinScore": 0.0967,
+          "vlmScore": 0.8482,
+          "fusedScore": 0.8629,
+          "note": "Swapped caption 'scrub shoe sole with wooden brush' (SigLIP=-0.013 vs true=0.038)"
+        },
+        {
+          "id": "wo_neg_23",
+          "episodeHash": "69b4adc6f0f8027b635c76f4",
+          "isDefect": false,
+          "kinScore": 0.0967,
+          "vlmScore": 0.5262,
+          "fusedScore": 0.572,
+          "note": "Matched visual caption (SigLIP=0.038)"
+        },
+        {
+          "id": "wo_pos_24",
+          "episodeHash": "69b4b403d99f32c1d5332249",
+          "isDefect": true,
+          "kinScore": 0.0968,
+          "vlmScore": 0.743,
+          "fusedScore": 0.7679,
+          "note": "Swapped caption 'pick up bag' (SigLIP=0.008 vs true=0.050)"
+        },
+        {
+          "id": "wo_neg_24",
+          "episodeHash": "69b4b403d99f32c1d5332249",
+          "isDefect": false,
+          "kinScore": 0.0968,
+          "vlmScore": 0.4283,
+          "fusedScore": 0.4836,
+          "note": "Matched visual caption (SigLIP=0.050)"
+        },
+        {
+          "id": "wo_pos_25",
+          "episodeHash": "69b4bee26e1591125967e8aa",
+          "isDefect": true,
+          "kinScore": 0.1022,
+          "vlmScore": 0.7644,
+          "fusedScore": 0.7885,
+          "note": "Swapped caption 'turn trowel, tap soil in cup with ' (SigLIP=0.004 vs true=0.066)"
+        },
+        {
+          "id": "wo_neg_25",
+          "episodeHash": "69b4bee26e1591125967e8aa",
+          "isDefect": false,
+          "kinScore": 0.1022,
+          "vlmScore": 0.3092,
+          "fusedScore": 0.3798,
+          "note": "Matched visual caption (SigLIP=0.066)"
+        },
+        {
+          "id": "wo_pos_26",
+          "episodeHash": "69b4ea917bc9e8b3eac05d8b",
+          "isDefect": true,
+          "kinScore": 0.1119,
+          "vlmScore": 0.7615,
+          "fusedScore": 0.7882,
+          "note": "Swapped caption 'carve clay with scalpel' (SigLIP=0.005 vs true=0.051)"
+        },
+        {
+          "id": "wo_neg_26",
+          "episodeHash": "69b4ea917bc9e8b3eac05d8b",
+          "isDefect": false,
+          "kinScore": 0.1119,
+          "vlmScore": 0.422,
+          "fusedScore": 0.4867,
+          "note": "Matched visual caption (SigLIP=0.051)"
+        },
+        {
+          "id": "wo_pos_27",
+          "episodeHash": "69b4ebb6e51948e7b02d9f3f",
+          "isDefect": true,
+          "kinScore": 0.0968,
+          "vlmScore": 0.8511,
+          "fusedScore": 0.8655,
+          "note": "Swapped caption 'fill small container with tan snac' (SigLIP=-0.014 vs true=0.039)"
+        },
+        {
+          "id": "wo_neg_27",
+          "episodeHash": "69b4ebb6e51948e7b02d9f3f",
+          "isDefect": false,
+          "kinScore": 0.0968,
+          "vlmScore": 0.5118,
+          "fusedScore": 0.5591,
+          "note": "Matched visual caption (SigLIP=0.039)"
+        },
+        {
+          "id": "wo_pos_28",
+          "episodeHash": "69b51ff8f83765e0c840d35f",
+          "isDefect": true,
+          "kinScore": 0.1129,
+          "vlmScore": 0.6444,
+          "fusedScore": 0.6845,
+          "note": "Swapped caption 'thread beads onto string' (SigLIP=0.022 vs true=0.070)"
+        },
+        {
+          "id": "wo_neg_28",
+          "episodeHash": "69b51ff8f83765e0c840d35f",
+          "isDefect": false,
+          "kinScore": 0.1129,
+          "vlmScore": 0.2858,
+          "fusedScore": 0.3664,
+          "note": "Matched visual caption (SigLIP=0.070)"
+        },
+        {
+          "id": "wo_pos_29",
+          "episodeHash": "69b53f2d9605a9793b6b9360",
+          "isDefect": true,
+          "kinScore": 0.097,
+          "vlmScore": 0.6495,
+          "fusedScore": 0.6835,
+          "note": "Swapped caption 'turn trowel, tap soil in cup with ' (SigLIP=0.022 vs true=0.135)"
+        },
+        {
+          "id": "wo_neg_29",
+          "episodeHash": "69b53f2d9605a9793b6b9360",
+          "isDefect": false,
+          "kinScore": 0.097,
+          "vlmScore": 0.0467,
+          "fusedScore": 0.1392,
+          "note": "Matched visual caption (SigLIP=0.135)"
+        },
+        {
+          "id": "wo_pos_30",
+          "episodeHash": "69b5685bc4d1de4eaf0d3035",
+          "isDefect": true,
+          "kinScore": 0.0944,
+          "vlmScore": 0.4181,
+          "fusedScore": 0.473,
+          "note": "REAL Zarr hallucination (SigLIP=0.051 vs DB=0.108)"
+        },
+        {
+          "id": "wo_neg_30",
+          "episodeHash": "69b5685bc4d1de4eaf0d3035",
+          "isDefect": false,
+          "kinScore": 0.0944,
+          "vlmScore": 0.1048,
+          "fusedScore": 0.1893,
+          "note": "Matched visual caption (SigLIP=0.108)"
+        },
+        {
+          "id": "wo_pos_31",
+          "episodeHash": "69b68aac80012debc6d9729f",
+          "isDefect": true,
+          "kinScore": 0.1142,
+          "vlmScore": 0.479,
+          "fusedScore": 0.5385,
+          "note": "Swapped caption 'fill empty plastic bag with beads' (SigLIP=0.043 vs true=0.061)"
+        },
+        {
+          "id": "wo_neg_31",
+          "episodeHash": "69b68aac80012debc6d9729f",
+          "isDefect": false,
+          "kinScore": 0.1142,
+          "vlmScore": 0.3451,
+          "fusedScore": 0.4199,
+          "note": "Matched visual caption (SigLIP=0.061)"
+        },
+        {
+          "id": "wo_pos_32",
+          "episodeHash": "69b8921be48871cbcfdcd1a1",
+          "isDefect": true,
+          "kinScore": 0.1087,
+          "vlmScore": 0.7255,
+          "fusedScore": 0.7553,
+          "note": "Swapped caption 'sharpen knife with manual sharpene' (SigLIP=0.011 vs true=0.085)"
+        },
+        {
+          "id": "wo_neg_32",
+          "episodeHash": "69b8921be48871cbcfdcd1a1",
+          "isDefect": false,
+          "kinScore": 0.1087,
+          "vlmScore": 0.1949,
+          "fusedScore": 0.2824,
+          "note": "Matched visual caption (SigLIP=0.085)"
+        },
+        {
+          "id": "wo_pos_33",
+          "episodeHash": "69b92dedfe5dea81e8054629",
+          "isDefect": true,
+          "kinScore": 0.1206,
+          "vlmScore": 0.7479,
+          "fusedScore": 0.7783,
+          "note": "Swapped caption 'turn trowel, tap soil in cup with ' (SigLIP=0.007 vs true=0.061)"
+        },
+        {
+          "id": "wo_neg_33",
+          "episodeHash": "69b92dedfe5dea81e8054629",
+          "isDefect": false,
+          "kinScore": 0.1206,
+          "vlmScore": 0.3443,
+          "fusedScore": 0.4234,
+          "note": "Matched visual caption (SigLIP=0.061)"
+        },
+        {
+          "id": "wo_pos_34",
+          "episodeHash": "69b99e26cd21362494944a7f",
+          "isDefect": true,
+          "kinScore": 0.0983,
+          "vlmScore": 0.4647,
+          "fusedScore": 0.5173,
+          "note": "Swapped caption 'clean sink area with cloth' (SigLIP=0.045 vs true=0.086)"
+        },
+        {
+          "id": "wo_neg_34",
+          "episodeHash": "69b99e26cd21362494944a7f",
+          "isDefect": false,
+          "kinScore": 0.0983,
+          "vlmScore": 0.189,
+          "fusedScore": 0.2687,
+          "note": "Matched visual caption (SigLIP=0.086)"
+        },
+        {
+          "id": "wo_pos_35",
+          "episodeHash": "69ba00995ce896083ab0d6fe",
+          "isDefect": true,
+          "kinScore": 0.0992,
+          "vlmScore": 0.5349,
+          "fusedScore": 0.581,
+          "note": "Swapped caption 'place green strips over red items ' (SigLIP=0.036 vs true=0.079)"
+        },
+        {
+          "id": "wo_neg_35",
+          "episodeHash": "69ba00995ce896083ab0d6fe",
+          "isDefect": false,
+          "kinScore": 0.0992,
+          "vlmScore": 0.2263,
+          "fusedScore": 0.3031,
+          "note": "Matched visual caption (SigLIP=0.079)"
+        },
+        {
+          "id": "wo_pos_36",
+          "episodeHash": "696ce820c14d3f6041dd6aeb",
+          "isDefect": true,
+          "kinScore": 0.1013,
+          "vlmScore": 0.6836,
+          "fusedScore": 0.7157,
+          "note": "Swapped caption 'pick up brush, brush the upper par' (SigLIP=0.017 vs true=0.029)"
+        },
+        {
+          "id": "wo_neg_36",
+          "episodeHash": "696ce820c14d3f6041dd6aeb",
+          "isDefect": false,
+          "kinScore": 0.1013,
+          "vlmScore": 0.5939,
+          "fusedScore": 0.635,
+          "note": "Matched visual caption (SigLIP=0.029)"
+        },
+        {
+          "id": "wo_pos_37",
+          "episodeHash": "69b1c3d03780875f4907ba3c",
+          "isDefect": true,
+          "kinScore": 0.0908,
+          "vlmScore": 0.4726,
+          "fusedScore": 0.5205,
+          "note": "REAL Zarr hallucination (SigLIP=0.044 vs DB=0.020)"
+        },
+        {
+          "id": "wo_neg_37",
+          "episodeHash": "69b1c3d03780875f4907ba3c",
+          "isDefect": false,
+          "kinScore": 0.0908,
+          "vlmScore": 0.6632,
+          "fusedScore": 0.6938,
+          "note": "Matched visual caption (SigLIP=0.020)"
+        }
+      ]
+    }
+  ],
+  "adjudicationItems": [
+    {
+      "id": "adj_01_69b5685b",
+      "episodeHash": "69b5685bc4d1de4eaf0d3035",
+      "shortHash": "69b5685b",
+      "dbTask": "decorating_cookies",
+      "dbDescription": "Trimming and detailing pink fondant on a yellow circular base using a precision knife to create a specific design.",
+      "zarrCaptionsPreview": "carve clay with scalpel | carve clay with scalpel, remove excess clay on edges | remove excess clay, place clay on table | carve clay with scalpel, adjust clay",
+      "zarrAttrDescription": "The person is using a precision tool to carve and refine a pink fondant design onto a yellow circular base, removing excess material to reveal the shape.",
+      "tokenOverlap": 0.0,
+      "siglipDbSim": 0.1079,
+      "siglipZarrSim": 0.0545,
+      "siglipMargin": 0.0534,
+      "vlmPick": "tie",
+      "visualAuditLabel": "db_right",
+      "auditReason": "MP4 clearly shows rolling pin, cookie cutters, and craft knife trimming pink cookie fondant on yellow cookie base. All 4 Zarr spans hallucinate 'carve clay with scalpel'.",
+      "frameUrl": "frames/69b5685b_f900.jpg",
+      "hasDirectionTrap": false
+    },
+    {
+      "id": "adj_02_69b1c3d0",
+      "episodeHash": "69b1c3d03780875f4907ba3c",
+      "shortHash": "69b1c3d0",
+      "dbTask": "repairing_watch_bands",
+      "dbDescription": "Using pliers to adjust or repair the links and pins of a metal watch band.",
+      "zarrCaptionsPreview": "clean chain with tweezers",
+      "zarrAttrDescription": "The person is using pliers to meticulously adjust or repair a small link on a piece of jewelry chain.",
+      "tokenOverlap": 0.0,
+      "siglipDbSim": 0.0197,
+      "siglipZarrSim": 0.0443,
+      "siglipMargin": -0.0246,
+      "vlmPick": "zarr_right",
+      "visualAuditLabel": "db_right",
+      "auditReason": "MP4 shows metal pliers repairing links/pins of a watch band (plus a sleeping white cat at top-left). Zarr collapses 40.6 s into 1 wrong span: 'clean chain with tweezers'.",
+      "frameUrl": "frames/69b1c3d0_f450.jpg",
+      "hasDirectionTrap": false
+    },
+    {
+      "id": "adj_03_696e88c5",
+      "episodeHash": "696e88c5f30588a493c07e62",
+      "shortHash": "696e88c5",
+      "dbTask": "drawing",
+      "dbDescription": "A person uses pre-cut letter stencils and a black pen to trace the letters 'M', 'E', 'M', 'B', 'E', 'R' onto a new sheet of styrofoam.",
+      "zarrCaptionsPreview": "pick up block, remove scrap, clean excess scrape | pick up scrap | place scrap aside, clean excess scrape | remove scrap from foam number, place scrap aside,...",
+      "zarrAttrDescription": "The person is carefully removing foam number cutouts from rectangular foam blocks and cleaning off excess scrap material.",
+      "tokenOverlap": 0.083,
+      "siglipDbSim": 0.0667,
+      "siglipZarrSim": 0.0592,
+      "siglipMargin": 0.0075,
+      "vlmPick": "zarr_right",
+      "visualAuditLabel": "zarr_right",
+      "auditReason": "MP4 shows peeling foam scrap off pre-cut 3D white styrofoam letters/numbers with zero pen or drawing. Explorer DB VLM hallucinated 'drawing' with black pen tracing 'M-E-M-B-E-R'.",
+      "frameUrl": "frames/696e88c5_f1000.jpg",
+      "hasDirectionTrap": false
+    },
+    {
+      "id": "adj_04_696baeb8",
+      "episodeHash": "696baeb879188f9419302990",
+      "shortHash": "696baeb8",
+      "dbTask": "packaging_incense",
+      "dbDescription": "A person continues to package small, cone-shaped incense sticks into small, clear plastic cups. They scoop the incense from a larger container, place it in the cup, and then secure the lid.",
+      "zarrCaptionsPreview": "remove cup from stack, fill cup with snacks | pick up cup lid, cover cup, adjust cup, adjust cup lids on table | rotate cup | place cup with snacks on stacks...",
+      "zarrAttrDescription": "The person fills small plastic cups with brown sticks from a container and seals them with lids.",
+      "tokenOverlap": 0.167,
+      "siglipDbSim": 0.1576,
+      "siglipZarrSim": 0.0573,
+      "siglipMargin": 0.1003,
+      "vlmPick": "db_right",
+      "visualAuditLabel": "zarr_right",
+      "auditReason": "MP4 shows Indonesian retail stall ('MELAYANI PEMBELIAN GROSIR DAN ECER') packing crispy snack sticks into clear cups. Explorer DB hallucinated 'packaging_incense' / 'incense_cones'.",
+      "frameUrl": "frames/696baeb8_f150.jpg",
+      "hasDirectionTrap": false
+    },
+    {
+      "id": "adj_05_69b4a042",
+      "episodeHash": "69b4a042e7e57ee3fa956c77",
+      "shortHash": "69b4a042",
+      "dbTask": "sorting_beads",
+      "dbDescription": "Sorting small colored beads from a patterned mat into a plastic container.",
+      "zarrCaptionsPreview": "move beads from container to table | move beads from container to table",
+      "zarrAttrDescription": "A person is meticulously decorating a small flower-shaped template by picking up individual beads from a container and placing them onto the template.",
+      "tokenOverlap": 0.25,
+      "siglipDbSim": 0.1719,
+      "siglipZarrSim": 0.1208,
+      "siglipMargin": 0.0511,
+      "vlmPick": "tie",
+      "visualAuditLabel": "zarr_right",
+      "auditReason": "MP4 proves beads move OUT of the plastic container onto sorted piles on the mat. Explorer DB reverses transport direction ('from a patterned mat into a plastic container'). Static SigLIP is blind to direction.",
+      "frameUrl": "frames/69b4a042_f700.jpg",
+      "hasDirectionTrap": true
+    },
+    {
+      "id": "adj_06_696ac826",
+      "episodeHash": "696ac826ba086f973109c984",
+      "shortHash": "696ac826",
+      "dbTask": "portioning_ingredients",
+      "dbDescription": "A person is portioning a white powder from small plastic bags into a larger plastic container using a metal spoon and mixing it.",
+      "zarrCaptionsPreview": "fill bag with white powder using a spoon | adjust plastic bag | fill plastic bag with powder | seal bag and place in bowl | NO ACTION | reposition containers...",
+      "zarrAttrDescription": "The user fills small plastic bags with white powder and yellow crumbs using spoons, seals them, and organizes the workspace.",
+      "tokenOverlap": 0.364,
+      "siglipDbSim": 0.1298,
+      "siglipZarrSim": 0.0518,
+      "siglipMargin": 0.078,
+      "vlmPick": "db_right",
+      "visualAuditLabel": "zarr_right",
+      "auditReason": "MP4 proves white powder is scooped FROM container INTO small bags (matching Zarr spans 0 & 2), whereas Explorer DB reverses direction ('from small plastic bags into a larger plastic container'). Static SigLIP is blind to direction.",
+      "frameUrl": "frames/696ac826_f300.jpg",
+      "hasDirectionTrap": true
+    },
+    {
+      "id": "adj_07_69ba0099",
+      "episodeHash": "69ba00995ce896083ab0d6fe",
+      "shortHash": "69ba0099",
+      "dbTask": "sharpening_knives",
+      "dbDescription": "A person is sharpening a metal knife using a manual pull-through sharpener on a wooden table, then testing the sharpness on a piece of paper.",
+      "zarrCaptionsPreview": "sharpen knife with manual sharpener | sharpen knife with manual sharpener",
+      "zarrAttrDescription": "Sharpen a metal knife using a manual sharpener by repeatedly pulling the blade through the sharpening slot while holding the sharpener steady.",
+      "tokenOverlap": 0.25,
+      "siglipDbSim": 0.059,
+      "siglipZarrSim": 0.0793,
+      "siglipMargin": -0.0203,
+      "vlmPick": "zarr_right",
+      "visualAuditLabel": "zarr_right",
+      "auditReason": "MP4 confirms knife is sharpened repeatedly while white sheet of paper sits untouched on table through f=2745 (91.5 s). Explorer DB hallucinated 'testing the sharpness on a piece of paper' from the background prop.",
+      "frameUrl": "frames/69ba0099_f2745.jpg",
+      "hasDirectionTrap": false
+    },
+    {
+      "id": "adj_08_69b4b403",
+      "episodeHash": "69b4b403d99f32c1d5332249",
+      "shortHash": "69b4b403",
+      "dbTask": "cutting_paper",
+      "dbDescription": "Using scissors to trim and shape a red decorative card at a workspace.",
+      "zarrCaptionsPreview": "cut red card with scissors | cut red card with scissors",
+      "zarrAttrDescription": "A person is carefully aligning and attaching a red decorative card to a bundle of wooden sticks at a desk.",
+      "tokenOverlap": 0.429,
+      "siglipDbSim": 0.0861,
+      "siglipZarrSim": 0.0499,
+      "siglipMargin": 0.0362,
+      "vlmPick": "tie",
+      "visualAuditLabel": "both_ok",
+      "auditReason": "Both Explorer DB ('cutting_paper') and Zarr spans ('cut red card with scissors') accurately match the MP4 — it is the third caption (zarr.attrs['task_description']) that hallucinates 'attaching a red decorative card to wooden sticks'.",
+      "frameUrl": "frames/69b4b403_f900.jpg",
+      "hasDirectionTrap": false
+    },
+    {
+      "id": "adj_09_69b92ded",
+      "episodeHash": "69b92dedfe5dea81e8054629",
+      "shortHash": "69b92ded",
+      "dbTask": "dishwashing",
+      "dbDescription": "Washing a pan and a bowl in a kitchen sink using a sponge and soap, then rinsing them under running water.",
+      "zarrCaptionsPreview": "rinse pot with water, close faucet | shake pot, place pot on rack | pick up sponge and pan, pour water from pan | place pan in sink, pick up pot lid | scrub ...",
+      "zarrAttrDescription": "A person is scrubbing a pot and a glass bowl in a kitchen sink using a sponge and soapy water.",
+      "tokenOverlap": 0.5,
+      "siglipDbSim": 0.0965,
+      "siglipZarrSim": 0.0785,
+      "siglipMargin": 0.018,
+      "vlmPick": "tie",
+      "visualAuditLabel": "both_ok",
+      "auditReason": "Both Explorer DB ('dishwashing') and all 13 Zarr spans accurately describe washing/rinsing pots, lids, and pans with sponge and soap (temporal boundary issue only, not semantic hallucination).",
+      "frameUrl": "frames/69b92ded_f1680.jpg",
+      "hasDirectionTrap": false
+    },
+    {
+      "id": "adj_10_6972c57b",
+      "episodeHash": "6972c57bf759c9e8c92a617d",
+      "shortHash": "6972c57b",
+      "dbTask": "portioning_and_packaging_items",
+      "dbDescription": "Portion small items from bulk containers into smaller cups for retail sale.",
+      "zarrCaptionsPreview": "fill small container with tan snacks from large container | adjust tan snacks in small container | pick up lid from large container | rotate lid | place lid ...",
+      "zarrAttrDescription": "The person is sorting and packing small colored items from various bins and packets into a small clear container.",
+      "tokenOverlap": 0.111,
+      "siglipDbSim": 0.0931,
+      "siglipZarrSim": 0.0434,
+      "siglipMargin": 0.0497,
+      "vlmPick": "tie",
+      "visualAuditLabel": "both_ok",
+      "auditReason": "Explorer DB ('portioning_and_packaging_items') and Zarr spans ('fill small container with tan snacks') semantically agree on the retail cup-packing scene (only Span 15 mislabels active stacking as 'no action').",
+      "frameUrl": "frames/6972c57b_f600.jpg",
+      "hasDirectionTrap": false
+    },
+    {
+      "id": "adj_11_693a31ef",
+      "episodeHash": "693a31efb74aa07c3c24e56a",
+      "shortHash": "693a31ef",
+      "dbTask": "sorting_coffee_beans",
+      "dbDescription": "The person repeatedly scoops coffee beans into a bowl and spreads the beans in a wooden tray.",
+      "zarrCaptionsPreview": "scoop coffee beans into bowl | move coffee beans in wooden tray | scoop coffee beans into bowl | spread coffee beans in wooden tray | scoop coffee beans into...",
+      "zarrAttrDescription": "The person is manually sorting coffee beans in a wooden tray, picking out defective beans and placing them into a separate black bowl.",
+      "tokenOverlap": 0.625,
+      "siglipDbSim": 0.1514,
+      "siglipZarrSim": 0.117,
+      "siglipMargin": 0.0344,
+      "vlmPick": "tie",
+      "visualAuditLabel": "both_ok",
+      "auditReason": "Strong clean agreement (0.625 token overlap): both DB and 21 Zarr spans accurately describe scooping coffee beans into bowl and spreading beans in wooden tray.",
+      "frameUrl": "frames/693a31ef_f600.jpg",
+      "hasDirectionTrap": true
+    },
+    {
+      "id": "adj_12_6922fdcf",
+      "episodeHash": "6922fdcf16564f58c9f031ed",
+      "shortHash": "6922fdcf",
+      "dbTask": "making_bows",
+      "dbDescription": "The person folds a black ribbon into loops, secures it with wire to shape a bow, and places it in a basket.",
+      "zarrCaptionsPreview": "fold black ribbon into multiple loops | secure ribbon loops with thin wire | arrange ribbon loops to shape bow | cut ribbon with scissors | place looped ribb...",
+      "zarrAttrDescription": "The person is crafting a decorative bow using black ribbon, securing it with a thin wire and trimming the ends with scissors.",
+      "tokenOverlap": 0.7,
+      "siglipDbSim": 0.1872,
+      "siglipZarrSim": 0.1185,
+      "siglipMargin": 0.0687,
+      "vlmPick": "db_right",
+      "visualAuditLabel": "both_ok",
+      "auditReason": "Highest token agreement (0.700): both DB ('making_bows') and Zarr spans ('fold black ribbon into multiple loops', 'secure ribbon loops with thin wire') faithfully match the video.",
+      "frameUrl": "frames/6922fdcf_f600.jpg",
+      "hasDirectionTrap": false
+    },
+    {
+      "id": "adj_13_696d9ebe",
+      "episodeHash": "696d9ebe92f396e3ef80848b",
+      "shortHash": "696d9ebe",
+      "dbTask": "organizing_candies",
+      "dbDescription": "A person is organizing lollipops by picking them up from a black tray and placing them into a white basket.",
+      "zarrCaptionsPreview": "pick up lollipop from tray, place lollipop in basket | pick up lollipops, place lollipops in basket, adjust lollipops on tray, pick up lollipop, place lollip...",
+      "zarrAttrDescription": "Sorting lollipops from a tray into a small basket by picking them up in small groups.",
+      "tokenOverlap": 0.375,
+      "siglipDbSim": 0.099,
+      "siglipZarrSim": 0.058,
+      "siglipMargin": 0.041,
+      "vlmPick": "tie",
+      "visualAuditLabel": "both_ok",
+      "auditReason": "Clean semantic agreement on organizing lollipops from black tray into white basket across 42 Zarr spans.",
+      "frameUrl": "frames/696d9ebe_f600.jpg",
+      "hasDirectionTrap": true
+    },
+    {
+      "id": "adj_14_6970d5a4",
+      "episodeHash": "6970d5a430f9865ce9ff1a8d",
+      "shortHash": "6970d5a4",
+      "dbTask": "cleaning_shoes",
+      "dbDescription": "The person scrubs a shoe with a brush, dips the brush into a container, and scrubs again.",
+      "zarrCaptionsPreview": "scrub shoe with brush | dip brush in container | scrub shoe with brush",
+      "zarrAttrDescription": "The person is cleaning a white shoe using a brush and a container of cleaning solution.",
+      "tokenOverlap": 0.5,
+      "siglipDbSim": 0.0712,
+      "siglipZarrSim": 0.0544,
+      "siglipMargin": 0.0168,
+      "vlmPick": "tie",
+      "visualAuditLabel": "both_ok",
+      "auditReason": "Clean agreement (0.500 token overlap): both DB ('cleaning_shoes') and Zarr spans ('scrub shoe with brush', 'dip brush in container') accurately match the video.",
+      "frameUrl": "frames/6970d5a4_f600.jpg",
+      "hasDirectionTrap": false
+    }
+  ],
+  "directionTrapSummary": {
+    "testedEpisodes": 6,
+    "meanAbsDelta": 0.0051,
+    "correctDirectionCount": 2,
+    "conclusion": "Across 6 verified transport episodes, static google/siglip-base-patch16-224 shows mean |Δcos| = 0.0051 between true and reversed source↔destination prompts (2/6 cleanly > +0.005), proving single-frame VLMs fail silently on directional reversals and must be paired with temporal video encoders or 3D trajectory grounding."
+  }
+}

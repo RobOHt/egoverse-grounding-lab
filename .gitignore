@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+web/node_modules/
+web/dist/
+web/test-results/
+web/playwright-report/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+pipeline/.venv/
+pipeline/cache/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.log

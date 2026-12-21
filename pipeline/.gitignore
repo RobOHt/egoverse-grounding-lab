@@ -1,0 +1,6 @@
+.pydeps_py311/
+.pydeps_py313/
+cache/vlm_frames/
+__pycache__/
+*.pyc
+.pytest_cache/
